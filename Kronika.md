@@ -76,7 +76,7 @@ Urzędowy spis nauczycieli. W wierszu 34 Schmidt, Neu Grunau, na próbę. [19](
 
 ### Stolarz i szewc
 
-Tego samego lata Rosa Ristau zażądała rozwodu z mistrzem stolarskim Carlem Friedrichem Ristauem. Napisała, że znęcał się nad nią tak, że mogła stracić życie, groził jej, nie dawał na utrzymanie i pił. Nikt nie wiedział, gdzie teraz jest. [34](https://archive.org/details/pbc.gda.pl.Nr_35_74923/page/n6/mode/1up)
+Latem 1863 roku Rosa Ristau zażądała rozwodu z mistrzem stolarskim Carlem Friedrichem Ristauem. Napisała, że znęcał się nad nią tak, że mogła stracić życie, groził jej, nie dawał na utrzymanie i pił. Nikt nie wiedział, gdzie teraz jest. [34](https://archive.org/details/pbc.gda.pl.Nr_35_74923/page/n6/mode/1up)
 
 Szewc Moritz Fauck odszedł latem 1868 roku. Jego żona Rose czekała ponad dwa lata. Potem też poszła do sądu. Szewca wezwano przez gazetę na 14 kwietnia 1871 roku. [35](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=188)
 
@@ -212,7 +212,7 @@ Stanisław Kosiarkiewicz był do 1978 roku tokarzem w Debrznie. Potem kupił n
 
 ### Osiem punktów karnych
 
-Jego syn Krzysztof trenował orkę od dwunastego roku życia. W 2002 roku został mistrzem Polski. Rok później pojechał na europejskie zawody do Turyngii, z seryjnym pługiem. Zajął dwudzieste miejsce na dwudziestu ośmiu. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
+Syn Stanisława Kosiarkiewicza, Krzysztof, trenował orkę od dwunastego roku życia. W 2002 roku został mistrzem Polski. Rok później pojechał na europejskie zawody do Turyngii, z seryjnym pługiem. Zajął dwudzieste miejsce na dwudziestu ośmiu. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
 Zaraz potem bronił tytułu w kraju. Znajomy chciał z nim porozmawiać i wsiadł do ciągnika. Tego nie było wolno. Osiem punktów karnych i trzecie miejsce. Do pierwszego zabrakło trzech punktów. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 

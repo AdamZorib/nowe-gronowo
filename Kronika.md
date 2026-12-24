@@ -1,0 +1,657 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1845 · Zanim powstała wieś
+
+Nowe Gronowo leży w gminie Debrzno, trzy i pół kilometra od [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/). [2](https://www.polskawliczbach.pl/wies_Nowe_Gronowo) Do 1945 roku nazywało się Neu Grunau albo Neu-Grunau. Średniowiecznego dokumentu wieś nie ma i mieć nie może. Ta wieś zaczęła się w 1845 roku. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644)
+
+### Las na granicy
+
+Na mapie z około 1800 roku nie ma tu żadnej wsi. Jest las z napisem „Adliche Waldung Babusch”, szlachecki las Babusch, a w nim leśniczówka. Najpewniej stała tuż obok miejsca, gdzie dziś są domy. [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+![Zanim powstała wieś](assets/mapa1800.webp)
+
+Mapa Schroettera. Las z napisem „Adliche Waldung Babusch”, z prawej u dołu Grunau, dziś Stare Gronowo. [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Sucha struga
+
+O ten las długo się spierano. 17 listopada 1681 roku komisarze króla sypali kopce między ziemią miasta Debrzna a dobrami Grunau. Burmistrz Matthias Nitze i sześciu mieszczan przysięgali na klęczkach nad strugą Staluną. Nie było w niej wody. [5](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) Dwieście lat później słownik napisał, że Nowe Gronowo leży „nad strugą Stalunką”. [16](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873)
+
+### Dwie próby
+
+W sierpniu 1841 roku dziedzic Grunau, von Pelet, ogłosił, że odda w wieczystą dzierżawę 49 działek leśnej ziemi. Każda miała cztery [morgi](https://adamzorib.github.io/czarne/slownik.html#morga). [6](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) W listopadzie następnego roku dobra miał już von Gemmingen. On z kolei chciał rozdać pastwiska „w dużych i małych parcelach”. [7](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=679) Czy ktoś się wtedy zgłosił, nie wiemy.
+
+## 1845–1871 · Tysiąc mórg na sto lat
+
+### Pięć linijek
+
+12 września 1845 roku von Gemmingen spróbował jeszcze raz. Dał ogłoszenie do gazet urzędowych. „Tysiąc mórg pastwiska”, około 255 hektarów, nadającego się pod pszenicę. Na sto lat. W małych kawałkach dowolnej wielkości. „Warunki można tu codziennie obejrzeć”. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644) To samo wydrukowano w Bydgoszczy i w Koszalinie. [9](https://www.digitale-sammlungen.de/de/view/bsb10001693?page=835) [10](https://www.digitale-sammlungen.de/de/view/bsb10795755?page=582)
+
+![„Tausend Morgen Hütung”](assets/ogloszenie1845.webp)
+
+Ogłoszenie dziedzica von Gemmingena z 12 września. Od niego zaczyna się wieś. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644)
+
+Tym razem ludzie przyszli.
+
+### Czterdzieści dwie parcele
+
+W 1846 roku wydzierżawiono 42 parcele. Miały od dziesięciu do dwudziestu mórg, czyli od dwóch i pół do pięciu hektarów. „Dzierżawcy te parcele zabudowali”, opisała dziesięć lat później gazeta w Berlinie. Tak powstała kolonia. [11](https://www.digitale-sammlungen.de/de/view/bsb10486470?page=317) Domy stawiali więc na cudzej ziemi.
+
+![Jak powstała kolonia](assets/kolonia1856.webp)
+
+Berlińska gazeta rządowa z 15 lutego opowiada o 42 parcelach. [11](https://www.digitale-sammlungen.de/de/view/bsb10486470?page=317)
+
+Nazwisk pierwszych czterdziestu dwóch dzierżawców nie znamy. Nie wiemy też, kto podpisywał z nimi umowy. W 1846 roku dobra kupił Alexander Livonius. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/nowe-gronowo-cmentarz.html)
+
+### Najpierw gmina, potem nazwa
+
+Wszyscy zainteresowani zgodnie poprosili o własną [gminę](https://adamzorib.github.io/czarne/slownik.html#gmina). [11](https://www.digitale-sammlungen.de/de/view/bsb10486470?page=317) 1 lutego 1856 roku król się zgodził. [12](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) Nazwa Neu Grunau stała już w tym rozkazie. Urząd ogłosił, że ją zatwierdził, dopiero prawie dziewięć miesięcy później. [13](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=441)
+
+![Rozkaz króla](assets/gmina1856.webp)
+
+Obwieszczenie rejencji z 8 marca: kolonia zostaje samodzielną gminą. [12](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150)
+
+![Nazwa z pieczątką](assets/nazwa1856.webp)
+
+Obwieszczenie z 30 października: nowa kolonia dostała nazwę Neu-Grunau. [13](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=441)
+
+### Trzej sąsiedzi
+
+20 maja 1859 roku do gminy dołączono gospodarstwa Carla Dubslaffa, Christiana Birckholza i Johanna Schäfera. Wcześniej leżały w obwodzie dworskim. [14](https://www.digitale-sammlungen.de/de/view/bsb10014931?page=230) To pierwsi mieszkańcy tych pól, których znamy z nazwiska.
+
+![Dubslaff, Birckholz, Schäfer](assets/trzej1859.webp)
+
+Trzech gospodarzy przechodzi z dworu do gminy. [14](https://www.digitale-sammlungen.de/de/view/bsb10014931?page=230)
+
+W 1869 roku przyłączono jeszcze kolonię przy folwarku Wedelshof. [15](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=94) Domów miała nowa wieś już wcześniej więcej niż stara. Książka z 1868 roku podaje ich 79, a w Grunau razem z dworem sześćdziesiąt. Ludzi więcej było jednak w Grunau: 563 wobec 432. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n69/mode/1up)
+
+### Nauczyciel na próbę
+
+W 1861 roku szukano do szkoły nauczyciela. W marcu następnego roku szukano znowu. [17](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=255) [18](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=58) 27 sierpnia 1863 roku przyjęto Schmidta. W tabeli dopisano „auf Probe”, na próbę. [19](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=225)
+
+![„Auf Probe”](assets/nauczyciel1863.webp)
+
+Urzędowy spis nauczycieli. W wierszu 34 Schmidt, Neu Grunau, na próbę. [19](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=225)
+
+### Stolarz i szewc
+
+Tego samego lata Rosa Ristau zażądała rozwodu z mistrzem stolarskim Carlem Friedrichem Ristauem. Napisała, że znęcał się nad nią tak, że mogła stracić życie, groził jej, nie dawał na utrzymanie i pił. Nikt nie wiedział, gdzie teraz jest. [34](https://archive.org/details/pbc.gda.pl.Nr_35_74923/page/n6/mode/1up)
+
+Szewc Moritz Fauck odszedł latem 1868 roku. Jego żona Rose czekała ponad dwa lata. Potem też poszła do sądu. Szewca wezwano przez gazetę na 14 kwietnia 1871 roku. [35](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=188)
+
+![„Latem 1868 roku złośliwie ją opuścił”](assets/rozwod1870.webp)
+
+Sąd w Złotowie wzywa szewca Moritza Faucka. [35](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=188)
+
+## 1871–1918 · Wieś młodych i nieobecnych
+
+### Dziewięćdziesiąt domów
+
+1 grudnia 1871 roku mieszkało tu 538 osób w dziewięćdziesięciu domach. W żadnym późniejszym spisie, który znamy, nie było ich tylu. Tylko 214 urodziło się na miejscu. Dzieci do dziesięciu lat było 197. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) Kto był tu dorosły, ten najpewniej skądś przyszedł. Wieś miała dopiero dwadzieścia pięć lat.
+
+![538 osób](assets/spis1871.webp)
+
+Spis ludności. W wierszu 26 Grunau (Neu): 90 domów i 538 osób. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506)
+
+### Tory na ukos
+
+W maju 1877 roku otwarto przystanek w [Bukowie](https://adamzorib.github.io/bukowo/), na północnym skraju tutejszych pól. [33](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) Linia przecięła wieś ukosem. W 1878 roku strażnice od 232 do 235 należały do tego samego okręgu pocztowego co Neu Grunau. [32](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=89) Linia istnieje do dziś. Przystanek nazywa się teraz Bukowo Człuchowskie. [47](https://commons.wikimedia.org/wiki/File:BukowoCz%C5%82uchowskieTrainStop.jpg)
+
+### „Teraz w Ameryce”
+
+Johann Murkowski pożyczył od wdowy Evy Lettau trzysta marek. 19 maja 1885 roku sąd ogłosił, że wdowa żąda zwrotu i sześciu procent odsetek od 11 marca 1884 roku, a dłużnik jest „w Ameryce, w nieznanym miejscu”. [38](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=728)
+
+![„Jetzt in Amerika”](assets/ameryka1885.webp)
+
+Wdowa Eva Lettau pozywa dłużnika, który wyjechał za ocean. [38](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=728)
+
+Pozew jego żony Mathilde nosi datę 28 maja, dziewięć dni później. Chciała rozwodu. Sąd wezwał męża przez gazetę na 19 października, a potem jeszcze raz, na 1 lutego 1886 roku. [39](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1141) [40](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1430)
+
+W Ameryce był też Friedrich Stubbe. Został po nim dług u adwokatów: osiemnaście marek i osiemdziesiąt fenigów. Chcieli go wziąć z dwudziestu czterech marek, które Stubbe miał jeszcze w kasie rejencji. [37](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=77) Trzech innych mężczyzn sąd skazał w listopadzie 1872 roku, bo uchylili się od wojska. W lutym 1874 roku wciąż nie wiedział, gdzie są. [36](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=114) Kolonista Michael Gall miał odsiedzieć dziewięć miesięcy. W 1885 roku szukano go przez gazetę. [41](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1241) Za co był skazany, nie podano.
+
+### Stu czterdziestu dwóch na jednego
+
+W 1887 roku szkoła miała jedną klasę, jednego nauczyciela i 142 uczniów. Uczył ich Theodor Viereck, 37-latek po seminarium w Koszalinie. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) W 1890 roku gazeta w Elblągu wymieniła Neu-Grunau wśród wsi, w których przepełnione szkoły dostały drugą klasę. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.160.8332483)
+
+![142 uczniów](assets/szkola1887.webp)
+
+Spis szkół. W wierszu 15 Neu-Grunau i nauczyciel Theodor Viereck. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up)
+
+### Budka numer 235
+
+W 1898 roku dróżnik Diekert z Neu-Grunau dostał Powszechną Odznakę Honorową. Pilnował torów przy budce 235. [42](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297)
+
+![Budka 235](assets/droznik1898.webp)
+
+Lista odznaczonych kolejarzy, a na niej dróżnik Diekert. [42](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297)
+
+### Dwa języki
+
+W 1910 roku wieś miała 456 mieszkańców. Prawie wszyscy, 428 osób, podali język niemiecki. Polski podało dwadzieścia osiem, sami katolicy. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n29/mode/1up)
+
+### Listy strat
+
+W indeksie list strat z I wojny światowej znaleźliśmy 104 wpisy z Neu Grunau. To około sześćdziesięciu osób. Przy dwudziestu pięciu choć raz stoi, że nie żyją. Raz była to najpewniej pomyłka. Johann Kottke trafił na listę zabitych w listopadzie 1914 roku. W 1916 roku podano, że jest w niewoli, a w 1918, że wrócił. Są tu nazwiska znane z dawnych ogłoszeń: Birkholz, Dubslaff, Gall, Murkowski. Karl Polenz pojawia się siedem razy: sześć razy jako ranny, na końcu jako zaginiony. Może to jeden człowiek, a może dwóch o tym samym nazwisku. [44](https://doi.org/10.5281/zenodo.18330751)
+
+Alfred Herfort urodził się we wsi 18 czerwca 1896 roku. Chodził do szkoły w Charlottenburgu, dziś w Berlinie. W 1915 roku powołano go stamtąd do wojska. Pod Verdun granat ręczny zranił go w lewą nogę i rękę. Trafił do francuskiej niewoli. Wrócił pod koniec lutego 1920 roku, a w 1926 został lekarzem. [43](https://archive.org/details/IA41544323_0066)
+
+## 1918–1945 · Coraz mniej ludzi
+
+### Trzy klasy
+
+1 maja 1927 roku szkoła miała trzy klasy, dwóch nauczycieli i 86 dzieci. Dziesięcioro z nich było katolikami. [22](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+![Trzy klasy](assets/szkoly1927.webp)
+
+Spis szkół z 1 maja. Nagłówek i wiersze, wśród nich 274, Neu-Grunau. [22](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+### Sobota przed Zielonymi Świątkami
+
+7 czerwca 1930 roku zapaliło się u gospodarza Merdela. Wiał wiatr. Ogień przeskoczył z domu na stodołę, oborę i szopy. Dachy były ze słomy i papy. Budynki spłonęły do fundamentów. Uratowano sprzęty domowe i zwierzęta. Sprzęt rolniczy przepadł cały. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
+
+![Ogień u Merdela](assets/pozar1930.webp)
+
+Gazeta „Deutsche Rundschau” z 15 czerwca. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
+
+### Wieś bez środka
+
+Na mapie z 1936 roku nie ma placu ani głównej ulicy. Jest kilka równoległych dróg, a przy nich pojedyncze zagrody. Od dróg odchodzą pod kątem prostym miedze. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) Tak najpewniej wyglądają parcele z 1846 roku.
+
+![Wieś bez środka](assets/mapa1936.webp)
+
+Równoległe drogi, przy nich zagrody. Tory przecinają wieś ukosem. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+
+Mieszkańców ubywało. W 1925 roku było ich 430, w 1939 już tylko 335. [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html)
+
+### Ernst Birkholz
+
+Cmentarz leży przy szosie ze Starego Gronowa, koło skrzyżowania i dawnej szkoły. W 1992 roku naliczono na nim 106 mogił, trzydzieści lip i trzynaście dębów. Zachowała się tablica dziecka. Ernst Birkholz żył osiem miesięcy, od czerwca 1896 do lutego 1897 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/nowe-gronowo-cmentarz.html) Christian Birckholz był jednym z trzech gospodarzy z 1859 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb10014931?page=230) Czy to ta sama rodzina, nie wiemy.
+
+### Fryderyka Kalla
+
+„Ten teren zawsze był polsko-niemiecki, wielu ludzi znało oba języki”, mówiła w 2001 roku Fryderyka Kalla z Nowego Gronowa. Urodziła się w tej okolicy. Jako czternastolatka pracowała w Berlinie, w sklepie kuzynki. Trafiła tam na olimpiadę w 1936 roku, ale były takie tłumy, że „niewiele udało mi się zobaczyć”. Od 1940 roku była kucharką u barona Wilhelma Knigge w pałacu w Grunau. Opiekowała się też jego dziećmi. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+
+25 stycznia 1945 roku uciekła z rodziną barona na zachód. Jechali osiem tygodni konnym wozem obitym dywanami. W jednym wozie były dwadzieścia dwie osoby. Najmłodsza córka Kniggów miała osiem miesięcy. Baron miał plan gotowy wcześniej. Nocowali w majątkach, nigdy na wozach. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+
+Co działo się wtedy w samej wsi, nie wiemy. Nie znaleźliśmy żadnej relacji.
+
+## 1945–1989 · Nowe Gronowo
+
+### „Jednak zostaliśmy”
+
+W listopadzie 1946 roku Fryderyka Kalla wróciła. W Niemczech była bieda, a jej rodziców „ciągnęło w rodzinne strony”. „To, co tu zobaczyliśmy, niemile nas zaskoczyło. Jednak zostaliśmy”. Dwa lata później wyszła za mąż za człowieka z Witkowa, zza dawnej granicy. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+
+Gdyby umowy z 1846 roku trwały pełne sto lat, skończyłyby się właśnie wtedy. [11](https://www.digitale-sammlungen.de/de/view/bsb10486470?page=317) Czy ktoś z dawnych gospodarzy jeszcze tu wtedy mieszkał, nie wiemy. Dzierżawę zapewne o wiele wcześniej zamieniono na własność, ale dokumentu o tym nie znaleźliśmy.
+
+### Nazwa i powiat
+
+W 1947 roku ustalono urzędowo polską nazwę: Nowe Gronowo. [48](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Wieś należała jeszcze do powiatu złotowskiego. W 1971 roku gazeta podaje przy niej Złotów, w marcu 1972 już Człuchów. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70773) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71539)
+
+### Olimpiada i głosowanie przed dziesiątą
+
+W styczniu 1970 roku gazeta wymieniła troje zwycięzców wojewódzkich eliminacji Olimpiady Wiedzy Rolniczej. Jednym z nich był Zenon Rumiński z Nowego Gronowa. Mieli szansę wystąpić w finale w telewizji. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188)
+
+19 marca 1972 roku były wybory do Sejmu. Partyjna gazeta pochwaliła Nowe Gronowo: do dziesiątej rano głosowali wszyscy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71541) Lista kandydatów była w takich wyborach tylko jedna.
+
+### Stare kontra Nowe
+
+Latem 1985 roku Nowe Gronowo pojechało na turniej do Starego. „Na czele korowodu wjechały najstarsze powozy konne, a na zakończenie pojazdy najnowsze”. Były zawody, konkurs na haft i na najlepszą potrawę. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436)
+
+Potem do gazety przyszedł list. Nauczycielka spoza województwa napisała, że Nowe Gronowo wygrało „i słusznie”, ale „od początku było niesprawiedliwie”, a Stare skrzywdzono. Między drużynami rosła wrogość. Redakcja dała listowi tytuł „Zabawa zostawiła osad”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3444)
+
+### Ziemi nie można oszukać
+
+Antoni Madej przyszedł tu w 1972 roku. Kupił gospodarstwo, które jego ojciec oddał wcześniej państwu. „Było tego niecałe czternaście hektarów”. Zaczął od kur niosek. W 1989 roku miał 33 hektary, był sołtysem i kandydował do Sejmu z listy partii. „Jeść trzeba trzy razy dziennie i nie można tego zmienić”, tłumaczył. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4003) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
+
+## Od 1989 · Najprostsza bruzda
+
+### Od tokarza do rolnika
+
+Stanisław Kosiarkiewicz był do 1978 roku tokarzem w Debrznie. Potem kupił na kredyt niecałe dziesięć hektarów. Pierwszy ciągnik był cztery lata starszy od niego. Maszyny kupował ze złomu. W 2000 roku gospodarował z rodziną na ponad stu pięćdziesięciu hektarach. „Więcej napracowałem się kiedyś na dziewięciu hektarach” niż teraz, mówił. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59942)
+
+### Osiem punktów karnych
+
+Jego syn Krzysztof trenował orkę od dwunastego roku życia. W 2002 roku został mistrzem Polski. Rok później pojechał na europejskie zawody do Turyngii, z seryjnym pługiem. Zajął dwudzieste miejsce na dwudziestu ośmiu. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
+
+Zaraz potem bronił tytułu w kraju. Znajomy chciał z nim porozmawiać i wsiadł do ciągnika. Tego nie było wolno. Osiem punktów karnych i trzecie miejsce. Do pierwszego zabrakło trzech punktów. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
+
+### Śmieci nie będzie
+
+Na początku 2002 roku firma chciała otworzyć pakowalnię śmieci w dawnej jednostce wojskowej w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Mieszkańcy obu wsi się sprzeciwili. Do rady gminy trafił protest na piśmie. W lutym firma się wycofała. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+
+### Cukierki z nieba
+
+W czerwcu 2007 roku rada sołecka urządziła pierwszy festyn. Motolotnia zrzuciła dzieciom cukierki. Przygotowano ławki dla 130 osób i trzeba było dostawiać. „Nic się do tej pory nie działo. Chcielibyśmy, żeby Nowe Gronowo wreszcie zaistniało”, mówił sołtys Zdzisław Teter. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
+
+Zaistniało. Rok później wieś wygrała turniej siatkówki pięciu sołectw, a jesienią 2009 roku prowadziła w turniejach sołectw gminy Debrzno. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583) [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+
+### Dziś
+
+Szkoły już nie ma. W 2003 roku dzieci dojeżdżały do Starego Gronowa. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) W 2021 roku mieszkało tu 170 osób. [1](https://pl.wikipedia.org/wiki/Nowe_Gronowo)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**17 XI 1681** — Kopce graniczne przy lesie Babusch. [5](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18)
+
+**9 VIII 1841** — 49 działek leśnej ziemi do wzięcia. [6](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710)
+
+**18 XI 1842** — Von Gemmingen chce rozdać pastwiska. [7](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=679)
+
+**12 IX 1845** — Tysiąc mórg pastwiska na sto lat. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644)
+
+**1846** — 42 parcele wydzierżawione na sto lat. [11](https://www.digitale-sammlungen.de/de/view/bsb10486470?page=317)
+
+**1 II 1856** — Król zgadza się na osobną gminę. [12](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150)
+
+**30 X 1856** — Urząd zatwierdza nazwę Neu-Grunau. [13](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=441)
+
+**20 V 1859** — Trzej gospodarze przechodzą z dworu do gminy. [14](https://www.digitale-sammlungen.de/de/view/bsb10014931?page=230)
+
+**26 VI 1863** — Rosa Ristau żąda rozwodu ze stolarzem. [34](https://archive.org/details/pbc.gda.pl.Nr_35_74923/page/n6/mode/1up)
+
+**27 VIII 1863** — Nauczyciel Schmidt, na próbę. [19](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=225)
+
+**1868** — Szewc Fauck odchodzi latem. [35](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=188)
+
+**24 III 1869** — Kolonia Wedelshof dołącza do gminy. [15](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=94)
+
+**1 XII 1871** — 538 mieszkańców, najwięcej w znanych spisach. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506)
+
+**15 V 1877** — Otwarto przystanek w Bukowie. [33](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
+
+**19 V 1885** — Wdowa Lettau pozywa dłużnika w Ameryce. [38](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=728)
+
+**1887** — 142 uczniów w jednej klasie. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up)
+
+**1898** — Odznaka dla dróżnika Diekerta. [42](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297)
+
+**19 X 1915** — Alfred Herfort powołany do wojska. [43](https://archive.org/details/IA41544323_0066)
+
+**1 V 1927** — Trzy klasy, 86 dzieci. [22](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**7 VI 1930** — Pożar u Merdela. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
+
+**25 I 1945** — Fryderyka Kalla wyjeżdża z rodziną barona. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+
+**XI 1946** — Fryderyka Kalla wraca. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+
+**1947** — Urzędowa nazwa: Nowe Gronowo. [48](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+
+**I 1970** — Zenon Rumiński wśród zwycięzców wojewódzkiej Olimpiady Wiedzy Rolniczej. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188)
+
+**19 III 1972** — Cała wieś głosuje przed dziesiątą. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71541)
+
+**1985** — Turniej ze Starym Gronowem. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436)
+
+**1989** — Sołtys Madej kandyduje do Sejmu. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4003)
+
+**2002** — Krzysztof Kosiarkiewicz mistrzem Polski w orce. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
+
+**II 2002** — Firma rezygnuje z pakowalni śmieci. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+
+**VI 2007** — Cukierki z motolotni. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
+
+**2008** — Wygrany turniej siatkówki. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Nowym Gronowie?
+
+*Mieszkańcy wsi według kolejnych spisów*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1864 | 432 | Rok spisu przyjęty z porównania, liczba z książki z 1868 roku. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n69/mode/1up) |
+| 1867 | 493 | [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) |
+| 1871 | 538 | 90 domów. Najwięcej w znanych spisach. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) |
+| 1885 | 509 | [25](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=182) |
+| 1895 | 456 | [26](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=182) |
+| 1905 | 445 | [27](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n35/mode/1up) |
+| 1910 | 456 | 380 ewangelików, 76 katolików. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n29/mode/1up) |
+| 1925 | 430 | [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
+| 1933 | 385 | [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
+| 1939 | 335 | [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) |
+| 2002 | 201 | 55 gospodarstw domowych. [2](https://www.polskawliczbach.pl/wies_Nowe_Gronowo) |
+| 2021 | 170 | [1](https://pl.wikipedia.org/wiki/Nowe_Gronowo) |
+
+### Imiona i nazwiska
+
+**Matthias Nitze** — burmistrz Debrzna, 1681 rok
+
+**von Pelet** — dziedzic Grunau, 1841 rok
+
+**von Gemmingen** — dziedzic, autor ogłoszenia z 1845 roku
+
+**Alexander Livonius** — kupił dobra w 1846 roku
+
+**Carl Dubslaff** — gospodarz, 1859 rok
+
+**Christian Birckholz** — gospodarz, 1859 rok
+
+**Johann Schäfer** — gospodarz, 1859 rok
+
+**Schmidt** — nauczyciel, 1863 rok
+
+**Rosa i Carl Friedrich Ristau** — stolarz i jego żona, 1863 rok
+
+**Rose i Moritz Fauck** — szewc i jego żona, 1868–1871
+
+**Eva Lettau** — wdowa, pożyczyła trzysta marek
+
+**Johann i Mathilde Murkowscy** — on wyjechał do Ameryki
+
+**Friedrich Stubbe** — wyjechał do Ameryki
+
+**Theodor Viereck** — nauczyciel, 1887 rok
+
+**Diekert** — dróżnik, budka 235
+
+**Karl Polenz** — żołnierz, siedem wpisów na listach strat
+
+**Alfred Herfort** — lekarz, ranny pod Verdun
+
+**Merdel** — gospodarz, 1930 rok
+
+**Ernst Birkholz** — dziecko, 1896–1897
+
+**Fryderyka Kalla** — kucharka w pałacu, wspomnienia z 2001 roku
+
+**Wilhelm Knigge** — baron, właściciel Grunau
+
+**Zenon Rumiński** — jeden ze zwycięzców olimpiady w województwie, 1970 rok
+
+**Antoni Madej** — rolnik i sołtys, 1989 rok
+
+**Stanisław Kosiarkiewicz** — rolnik, wcześniej tokarz
+
+**Krzysztof Kosiarkiewicz** — mistrz Polski w orce, 2002 rok
+
+**Zdzisław Teter** — sołtys, 2007 rok
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj zestawu *Neu Grunau, Kreis Flatow*. Ważny jest powiat. To powiat złotowski, a nie człuchowski, do którego wieś należy dziś. W gazetach bywa też *Neugrunau*. Tak samo pisano wieś pod Dreznem. [44](https://doi.org/10.5281/zenodo.18330751) Stare Gronowo to osobna wieś, *Grunau*.
+
+Urząd stanu cywilnego był w Grunau od 1874 roku. Tam też była parafia ewangelicka. Katolicy należeli do Debrzna (*Preußisch Friedland*). [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=361) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n29/mode/1up)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie szkoły albo klasy. Umowę dzierżawy z 1846 roku lub dokument, który zamienił ją na własność. Relację o styczniu 1945 roku w samej wsi.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Nowym Gronowem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Nowe Gronowo (Neu-Grunau)
+
+Kilka równoległych dróg, a przy nich pojedyncze zagrody. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+
+### Przystanek (Bahnhof Buchholz)
+
+Otwarty w 1877 roku. Dziś przystanek Bukowo Człuchowskie. [33](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) [47](https://commons.wikimedia.org/wiki/File:BukowoCz%C5%82uchowskieTrainStop.jpg)
+
+### Stare Gronowo (Grunau)
+
+Stąd wyszło ogłoszenie z 1845 roku. Tu była parafia i urząd. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n29/mode/1up)
+
+### Wedelshof (Wedelshof)
+
+Kolonię przy tym folwarku dołączono do gminy w 1869 roku. [15](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=94)
+
+### Myśligoszcz (Marienfelde)
+
+W 2002 roku mieszkańcy obu wsi razem protestowali. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+
+### Mosiny (Mossin)
+
+Sąsiedzi od północy. Byli gośćmi festynu w 2007 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
+
+### Bukowo (Buchholz)
+
+Przez tutejszą pocztę szły listy do Nowego Gronowa. [31](https://www.digitale-sammlungen.de/de/view/bsb11370466?page=289)
+
+### Las Babusch (Babusch)
+
+Tak nazywał się las, który około 1800 roku sięgał aż do dzisiejszej wsi. [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer wzdłuż torów
+
+Mapa z 1936 roku. Zaczynamy na dawnej stacji Buchholz i idziemy na południowy zachód.
+
+### Przystanek (Bahnhof Buchholz)
+
+Stacja nosiła nazwę sąsiedniej wsi. Do najbliższych zagród Neu-Grunau było stąd ponad kilometr. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+
+### Budka dróżnika (B. W.)
+
+Skrót od Bahnwärter, dróżnik. Na mapie są dwie takie budki. Która z nich miała numer 235, nie wiemy. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [42](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297)
+
+### Przejazd (Bahnübergang)
+
+Tu jedna z dróg w poprzek wsi przecina tory. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+
+### Cmentarz i dawna szkoła (Friedhof)
+
+Krzyżyki na mapie to cmentarz. Zachowała się na nim tablica małego Ernsta Birkholza. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [3](https://poewangelicku.pl/przewodnik/dziedzictwo/nowe-gronowo-cmentarz.html)
+
+### Droga z zagrodami (Gehöfte)
+
+Zagroda przy zagrodzie, a za każdą wąski pas ziemi. Tak najpewniej podzielono pastwisko w 1846 roku. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [11](https://www.digitale-sammlungen.de/de/view/bsb10486470?page=317)
+
+## Neu Grunau im Kreis Flatow
+
+Nowe Gronowo, bis 1945 Neu Grunau, entstand aus einer Zeitungsanzeige. Am 12. September 1845 bot Gutsbesitzer v. Gemmingen in Grunau „Tausend Morgen Hütung“ auf hundert Jahre in kleinen Parzellen zur Pacht an. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644) 1846 wurden 42 Parzellen von 10 bis 20 Morgen vergeben und bebaut. [11](https://www.digitale-sammlungen.de/de/view/bsb10486470?page=317) Seit dem 1. Februar 1856 war Neu Grunau eine selbständige Gemeinde. [12](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150)
+
+1871 lebten hier 538 Menschen in 90 Häusern. [23](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) 1887 unterrichtete Lehrer Theodor Viereck 142 Schüler in einer Klasse. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) Am 7. Juni 1930 brannte das Gehöft des Besitzers Merdel nieder. [45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up) 1939 hatte das Dorf noch 335 Einwohner. [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html)
+
+Zur Familienforschung: Standesamt und evangelische Pfarrei Grunau, katholische Pfarrei Preußisch Friedland. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n29/mode/1up) Die Namen der ersten 42 Pächter kennen wir nicht, und über den Januar 1945 im Dorf fehlt jeder Bericht. Hinweise sind willkommen.
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Nowe Gronowo, Wikipedia](https://pl.wikipedia.org/wiki/Nowe_Gronowo) · PL  
+   Współrzędne z PRNG (nr 88793), SIMC 0743698, sołectwo, woj. słupskie 1975–1998, linia Chojnice–Piła, 170 mieszkańców w 2021 r. — Sprawdzono ze źródłem · XII 2026
+
+2. [Nowe Gronowo w liczbach (za GUS)](https://www.polskawliczbach.pl/wies_Nowe_Gronowo) · PL  
+   201 mieszkańców w 2002 r., 170 w 2021 r., gospodarstwa i mieszkania, odległości do sąsiednich wsi. — Sprawdzono ze źródłem · XII 2026
+
+3. [Nowe Gronowo, cmentarz ewangelicki, atlas dziedzictwa poewangelickiego](https://poewangelicku.pl/przewodnik/dziedzictwo/nowe-gronowo-cmentarz.html) · PL  
+   Karta cmentarza z 30 IX 1992, tablica dziecka z 1897 r., kupno dóbr przez Livoniusa w 1846 r. (za Goerkem, 1918), liczby z 1868 i 1925 r. Tekst zastrzeżony: tylko streszczać. — Opracowanie wtórne · odczyt XII 2026
+
+4. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Mapa 1∶150 000 z pomiarów 1796–1802: w miejscu wsi „Adliche Waldung Babusch”, las szlachecki, i leśniczówka „U.F. Orthbusch”. — Odczyt ze skanu · XII 2026
+
+5. [Programm des Progymnasiums zu Pr. Friedland, 1891](https://www.digitale-sammlungen.de/de/view/bsb11491328?page=18) · ŁAC  
+   S. 16–19: sypanie kopców granicznych w lesie Babusch 17 XI 1681, przysięga burmistrza nad suchą strugą Staluna. Odczytane przy kwerendzie Starego Gronowa. — Odczyt ze skanu · XII 2026
+
+6. [Amtsblatt der Kgl. Regierung zu Bromberg, 1841, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001689?page=710) · DE  
+   S. 678, nr 1373: v. Pelet z Grunau rozdaje w dzierżawę wieczystą 49 parcel po 4 morgi leśnej ziemi, 9 VIII 1841. — Odczyt ze skanu · XII 2026
+
+7. [Amts-Blatt der preußischen Regierung zu Köslin, 1842, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=679) · DE  
+   S. 375, nr 1321: v. Gemmingen z Grunau chce rozdać pastwiska w dużych i małych parcelach, 18 XI 1842. — Odczyt ze skanu · XII 2026
+
+8. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1845, Öffentlicher Anzeiger](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644) · DE  
+   S. 364, nr 29: 1000 mórg pastwiska w Grunau do wydzierżawienia na sto lat w małych parcelach, 12 IX 1845, podpisał v. Gemmingen. — Odczyt ze skanu · XII 2026
+
+9. [Amtsblatt der Kgl. Regierung zu Bromberg, 1845, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001693?page=835) · DE  
+   Nr 2090: to samo ogłoszenie v. Gemmingena z 12 IX 1845 w gazecie urzędowej w Bydgoszczy. — Odczyt ze skanu · XII 2026
+
+10. [Amts-Blatt der preußischen Regierung zu Köslin, 1845, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10795755?page=582) · DE  
+   To samo ogłoszenie v. Gemmingena w gazecie urzędowej w Koszalinie. — Odczyt ze skanu · XII 2026
+
+11. [Königlich Preußischer Staats-Anzeiger, 15 II 1856](https://www.digitale-sammlungen.de/de/view/bsb10486470?page=317) · DE  
+   S. 299: jak powstała kolonia Neu-Grunau, 42 parcele na sto lat, i dlaczego dostaje prawa gminy. — Odczyt ze skanu · XII 2026
+
+12. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1856](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=150) · DE  
+   S. 90, III: rozkazem z 1 II 1856 kolonia Neu Grunau zostaje samodzielną gminą. — Odczyt ze skanu · XII 2026
+
+13. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1856](https://www.digitale-sammlungen.de/de/view/bsb10014928?page=441) · DE  
+   S. 283, III: 30 X 1856 rejencja ogłasza, że nowa kolonia dostała nazwę Neu-Grunau. — Odczyt ze skanu · XII 2026
+
+14. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1859](https://www.digitale-sammlungen.de/de/view/bsb10014931?page=230) · DE  
+   S. 126, II: grunty Dubslaffa, Birckholza i Schäfera przechodzą z dworu Grunau do gminy Neu Grunau, 20 V 1859. — Odczyt ze skanu · XII 2026
+
+15. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1869](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=94) · DE  
+   Rozkaz z 24 III 1869: folwark Wedelshof osobnym obszarem dworskim, kolonia Wedelshof do gminy Neu Grunau. — Odczyt ze skanu · XII 2026
+
+16. [Słownik geograficzny Królestwa Polskiego, t. II, 1881](https://www.digitale-sammlungen.de/de/view/bsb11523032?page=873) · PL  
+   S. 853: Gronowo nowe, „nad strugą Stalunką”; błędna data „po r. 1766”. — Odczyt ze skanu · XII 2026
+
+17. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1861](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=255) · DE  
+   Posada nauczyciela w Neu Grunau wolna, zgłoszenia do dworu w Grunau. — Odczyt ze skanu · XII 2026
+
+18. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1862](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=58) · DE  
+   Posada nauczyciela znów wolna. — Odczyt ze skanu · XII 2026
+
+19. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1863](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=225) · DE  
+   S. 175, nr 34: nauczyciel Schmidt w Neu Grunau, na próbę, 27 VIII 1863. — Odczyt ze skanu · XII 2026
+
+20. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) · DE  
+   S. 83, nr 15: jednoklasowa szkoła ewangelicka, jeden nauczyciel, 142 uczniów; Theodor Viereck, ur. 23 III 1850, seminarium w Koszalinie 1871. — Odczyt ze skanu · XII 2026
+
+21. [Altpreußische Zeitung (Elbląg), 12 VII 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.160.8332483) · DE  
+   Z powiatu Flatow: w przepełnionych szkołach otwarto drugie klasy, także w Neu-Grunau. — Odczyt ze skanu · XII 2026
+
+22. [Die öffentlichen Volksschulen in Preußen, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
+   S. 75, nr 274: Neu-Grunau, 3 klasy, 86 dzieci, dwóch nauczycieli. — Odczyt ze skanu · XII 2026
+
+23. [Die Gemeinden und Gutsbezirke des Preussischen Staates, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) · DE  
+   S. 492–493, Kreis Flatow, nr 26: 538 osób, 90 domów. — Odczyt ze skanu · XII 2026
+
+24. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n69/mode/1up) · DE  
+   S. 4–5 (n69–n70), nr 59: 1505,09 morgi, 133 budynki, 79 domów, 432 osoby (342 ewangelików, 90 katolików), podatki, sądy, poczta. — Odczyt ze skanu · XII 2026
+
+25. [Gemeindelexikon Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=182) · DE  
+   S. 168–169, nr 58: 509 osób, 85 domów, 408 ha. — Odczyt ze skanu · XII 2026
+
+26. [Gemeindelexikon Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=182) · DE  
+   S. 166–167, nr 60: 456 osób, 76 domów. — Odczyt ze skanu · XII 2026
+
+27. [Gemeindelexikon Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n35/mode/1up) · DE  
+   S. 46–47, nr 62: 445 osób, 73 domy, języki. — Odczyt ze skanu · XII 2026
+
+28. [Gemeindelexikon Westpreußen, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n29/mode/1up) · DE  
+   Kreis Flatow, nr 61: 456 osób, 74 domy, 428 osób z językiem niemieckim, 28 z polskim. — Odczyt ze skanu · XII 2026
+
+29. [M. Rademacher, Deutsche Verwaltungsgeschichte, Landkreis Flatow](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html) · DE  
+   Neu Grunau: 430 osób w 1925 r., 385 w 1933, 335 w 1939. — Opracowanie wtórne · odczyt XII 2026
+
+30. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1874, dodatek o urzędach stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=361) · DE  
+   S. 3, nr 18: gmina Neu-Grunau w okręgu Grunau, urzędnik Blank, zastępca rektor Uthke. — Odczyt ze skanu · XII 2026
+
+31. [Alphabetisches Ortschafts-Verzeichniß für die Provinzen Ost- und Westpreußen, 1878](https://www.digitale-sammlungen.de/de/view/bsb11370466?page=289) · DE  
+   Neu-Grunau, wieś, poczta Buchholz. — Odczyt ze skanu · XII 2026
+
+32. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1878, okręgi pocztowe](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=89) · DE  
+   Strażnice kolejowe nr 232–235 w jednym okręgu z Neu Grunau. — Odczyt ze skanu · XII 2026
+
+33. [Central-Blatt für das Deutsche Reich, 1877](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) · DE  
+   S. 276: przystanek Buchholz otwarty 15 V 1877. Odczytane przy kwerendzie Bukowa. — Odczyt ze skanu · XII 2026
+
+34. [Öffentlicher Anzeiger, dodatek do Amtsblatt Marienwerder, 1863, nr 35](https://archive.org/details/pbc.gda.pl.Nr_35_74923/page/n6/mode/1up) · DE  
+   S. 465, nr 40: Rosa Ristau z Neu Grunau żąda rozwodu z mistrzem stolarskim; Flatow, 26 VI 1863. — Odczyt ze skanu · XII 2026
+
+35. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1870/71, Öffentlicher Anzeiger](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=188) · DE  
+   Nr 37: Rose Fauck z Neu Grunau żąda rozwodu z szewcem, który odszedł latem 1868 r.; Flatow, 28 X 1870. — Odczyt ze skanu · XII 2026
+
+36. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1874, Öffentlicher Anzeiger](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=114) · DE  
+   S. 196: lista skazanych za uchylanie się od wojska, wśród nich trzech z Neu Grunau. — Odczyt ze skanu · XII 2026
+
+37. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885, Öffentlicher Anzeiger](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=77) · DE  
+   S. 23, nr 74: adwokaci skarżą Friedricha Stubbego, dawniej w Neu Grunau, teraz w Ameryce. — Odczyt ze skanu · XII 2026
+
+38. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885, Öffentlicher Anzeiger](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=728) · DE  
+   S. 504, nr 76: wdowa Eva Lettau skarży Johanna Murkowskiego, teraz w Ameryce, o 300 marek. — Odczyt ze skanu · XII 2026
+
+39. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885, Öffentlicher Anzeiger](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1141) · DE  
+   S. 813, nr 99: Mathilde Murkowska z Neu Grunau żąda rozwodu z mężem w Ameryce, 27 VII 1885. — Odczyt ze skanu · XII 2026
+
+40. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885, Öffentlicher Anzeiger](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1430) · DE  
+   S. 1021–1022, nr 71: drugi termin rozprawy rozwodowej, 1 II 1886. — Odczyt ze skanu · XII 2026
+
+41. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885, Öffentlicher Anzeiger](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1241) · DE  
+   S. 889, nr 28: poszukiwany kolonista Michael Gall z Neu Grunau, dziewięć miesięcy więzienia. — Odczyt ze skanu · XII 2026
+
+42. [Eisenbahn-Verordnungs-Blatt, 1898](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297) · DE  
+   S. 267: odznaczenie dla dróżnika Diekerta z Neu-Grunau, strażnica nr 235, przy przejściu na emeryturę. — Odczyt ze skanu · XII 2026
+
+43. [A. Herfort, Zwei Fälle von Spaltureter, rozprawa doktorska, Berlin 1926](https://archive.org/details/IA41544323_0066) · DE  
+   Życiorys autora: urodzony w Neu-Grunau. — Tekst rozpoznany maszynowo · XII 2026
+
+44. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks list strat: 104 wpisy z Neu Grunau i Neugrunau w powiecie Flatow, około 62 osób, przy 25 adnotacja „tot”. Druku list nie oglądano. — Opracowanie wtórne · odczyt XII 2026
+
+45. [Deutsche Rundschau in Polen (Bydgoszcz), 15 VI 1930](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up) · DE  
+   „Aus den deutschen Nachbargebieten”: pożar zagrody Merdela w Neu-Grunau w sobotę przed Zielonymi Świątkami. — Odczyt ze skanu · XII 2026
+
+46. [Meßtischblatt 1∶25 000, arkusz 2470 (1074) Grunau, zdjęcie z 1921 r., wydanie z 1936](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) · MAPA  
+   Siatka równoległych dróg z zagrodami, przecięta ukosem przez tory; cmentarz, dwie strażnice kolejowe (B.W.). — Odczyt ze skanu · XII 2026
+
+47. [Przystanek Bukowo Człuchowskie, fot. Jaqbpl, 17 IV 2026, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BukowoCz%C5%82uchowskieTrainStop.jpg) · PL  
+   CC BY-SA 3.0. Dawny przystanek Buchholz na północnym skraju wsi, linia nr 203. — Sprawdzono ze źródłem · XII 2026
+
+48. [Szczeciński Dziennik Wojewódzki, 28 IV 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
+   S. 9, nr 39: Nowe Gronowo, przymiotnik „nowogronowski”. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Dziennik Człuchowski / Dziennik Bałtycki, 30 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621) · PL  
+   „Uciekając z pałacu”: wspomnienia Fryderyki Kalli z Nowego Gronowa. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [Głos Słupski (Głos Koszaliński), I 1970, nr 22](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188) · PL  
+   Zenon Rumiński z Nowego Gronowa przed telewizyjnym finałem Olimpiady Wiedzy Rolniczej. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Głos Słupski (Głos Koszaliński), II 1971, nr 45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70773) · PL  
+   Pożar stodoły, dziewięć sekcji strażackich, wieś jeszcze w powiecie złotowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Głos Słupski (Głos Koszaliński), III 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71539) · PL  
+   Pożar obory, wieś już w powiecie człuchowskim. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Głos Słupski (Głos Koszaliński), 20 III 1972, nr 80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71541) · PL  
+   Wybory: do dziesiątej rano zagłosowała cała wieś. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [Głos Pomorza (Słupsk), VII 1985, nr 152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) · PL  
+   Turniej wsi: Nowe Gronowo wjeżdża do Starego w korowodzie powozów i pojazdów. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Głos Pomorza (Słupsk), VII 1985, nr 160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3444) · PL  
+   „Zabawa zostawiła osad”: list czytelniczki o wygranej Nowego Gronowa. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Głos Pomorza (Słupsk), V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4003) · PL  
+   „Ziemi nie można oszukać”: Antoni Madej, sołtys, kandydat na posła. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Głos Pomorza (Słupsk), V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) · PL  
+   Lista kandydatów PZPR, mandat 347: Antoni Madej. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [Dziennik Człuchowski / Dziennik Bałtycki, 8 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59942) · PL  
+   Stanisław Kosiarkiewicz: od tokarza do rolnika na 150 hektarach. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [Dziennik Człuchowski / Dziennik Bałtycki, 15 II 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) · PL  
+   Myśligoszcz i Nowe Gronowo zatrzymały pakowalnię śmieci. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Dziennik Człuchowski / Dziennik Bałtycki, III 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) · PL  
+   Dzieci z Nowego Gronowa dojeżdżają do szkoły w Starym Gronowie. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [Dziennik Człuchowski / Dziennik Bałtycki, 19 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583) · PL  
+   „Rolnik na piątkę”: Krzysztof Kosiarkiewicz na europejskim konkursie orki w Turyngii. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [Dziennik Człuchowski / Dziennik Bałtycki, 29 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060) · PL  
+   „Słodycze prosto z nieba”: I Festyn Integracyjny, cukierki z motolotni. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [Dziennik Człuchowski / Dziennik Bałtycki, 31 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583) · PL  
+   Turniej piłki siatkowej pięciu sołectw: zwyciężyło Nowe Gronowo. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [Dziennik Człuchowski / Dziennik Bałtycki, 16 X 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460) · PL  
+   Turniej sołectw w Buce: Nowe Gronowo drugie, w klasyfikacji ogólnej pierwsze. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Słownik geograficzny z 1881 roku podaje, że wieś powstała „po r. 1766”. To pomyłka, bo ogłoszenie, gazety i mapy wskazują rok 1846. List strat z I wojny nie oglądaliśmy w druku, znamy je z indeksu. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).

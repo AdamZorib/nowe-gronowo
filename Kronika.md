@@ -84,6 +84,18 @@ Szewc Moritz Fauck odszedł latem 1868 roku. Jego żona Rose czekała ponad dwa
 
 Sąd w Złotowie wzywa szewca Moritza Faucka. [35](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=188)
 
+### Osiem tygodni po ślubie
+
+1 listopada 1867 roku kolonista Carl Dupslaff z Neu Grunau wziął ślub z Johanną Auguste Zell. Osiem tygodni później żona odeszła. Było to więc pewnie zaraz po Bożym Narodzeniu. Potem wyjechała do Ameryki. [68](https://archive.org/details/pbc.gda.pl.Nr_031_75417/page/n6)
+
+![Wezwanie dla żony w Ameryce](assets/rozwod1869.webp)
+
+Sąd w Złotowie wzywa Johannę Auguste Dupslaff. Dziennik urzędowy z 1869 roku. [68](https://archive.org/details/pbc.gda.pl.Nr_031_75417/page/n6)
+
+Mąż zażądał rozwodu. Sąd wezwał ją przez gazetę na 14 października 1869 roku, na jedenastą przed południem, do pokoju numer 1. Gdyby nie przyszła, sąd miał rozwiązać małżeństwo i uznać ją za jedyną winną. [68](https://archive.org/details/pbc.gda.pl.Nr_031_75417/page/n6) We wrześniu wezwanie wydrukowano jeszcze raz. [69](https://archive.org/details/pbc.gda.pl.Nr_036_1_75430/page/n3)
+
+W sprawie występował jej opiekun prawny, Jakob Kottke ze wsi. [68](https://archive.org/details/pbc.gda.pl.Nr_031_75417/page/n6) Pewnie nie była więc jeszcze pełnoletnia. Dlaczego odeszła, wezwanie nie mówi. Czy ktoś jej o nim powiedział za oceanem, nie wiemy.
+
 ## 1871–1918 · Wieś młodych i nieobecnych
 
 ### Dziewięćdziesiąt domów
@@ -120,9 +132,19 @@ W 1887 roku szkoła miała jedną klasę, jednego nauczyciela i 142 uczniów.
 
 Spis szkół. W wierszu 15 Neu-Grunau i nauczyciel Theodor Viereck. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up)
 
+### Maciora, bryczka i maszyna do szycia
+
+W czwartek 17 maja 1894 roku o dziesiątej rano komornik z Debrzna miał sprzedawać we wsi cudze rzeczy. Były wśród nich maciora z sześcioma prosiętami, bryczka, maszyna do szycia, sieczkarnia, duży stół, szafa na ubrania, szafa na bieliznę i komoda. Na liście była nawet pościel: pierzynę, dwa spodnie pierzaty i trzy poduszki. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
+
+![Licytacja we wsi](assets/licytacja1894.webp)
+
+Ogłoszenie komornika z maja 1894 roku. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
+
+Pewnie tak wyglądał dobytek jednej rodziny. Czyj był, ogłoszenie nie mówi. Kupujący mieli się zebrać u gospodzkiego Kellera i płacić gotówką. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
+
 ### Budka numer 235
 
-W 1898 roku dróżnik Diekert z Neu-Grunau dostał Powszechną Odznakę Honorową. Pilnował torów przy budce 235. [43](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297)
+W 1898 roku dróżnik Diekert z Neu-Grunau dostał Powszechną Odznakę Honorową. Dawniej pilnował torów przy budce 235. [43](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297) Był już wtedy na emeryturze i mieszkał daleko stąd, w Seelow za Odrą. [71](https://archive.org/details/kpbc.umk.pl.KM_01427_1898_245_160602/page/n1)
 
 ![Budka 235](assets/droznik1898.webp)
 
@@ -147,6 +169,10 @@ Alfred Herfort urodził się we wsi 18 czerwca 1896 roku. Chodził do szkoły w
 ![Trzy klasy](assets/szkoly1927.webp)
 
 Spis szkół z 1 maja. Nagłówek i wiersze, wśród nich 274, Neu-Grunau. [22](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+### Kto zna adres?
+
+28 marca 1930 roku w gazecie „Ostland” ukazało się małe ogłoszenie. Franz Fritz z Neu-Grunau pytał, kto zna adres Hermanna Wintera „albo jego żony”. Winter był wcześniej osadnikiem w Małej Cerkwicy. Obok niemieckich nazw wsi i powiatu Fritz podał w nawiasach polskie, pewnie dlatego, że wieś od dziesięciu lat leżała już w Polsce. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.13.15737288/page/n13) Po co szukał Winterów, nie napisał. Czy ich znalazł, nie wiemy.
 
 ### Sobota przed Zielonymi Świątkami
 
@@ -176,7 +202,7 @@ Cmentarz leży przy szosie ze Starego Gronowa, koło skrzyżowania i dawnej szk
 
 25 stycznia 1945 roku uciekła z rodziną barona na zachód. Jechali osiem tygodni konnym wozem obitym dywanami. W jednym wozie były dwadzieścia dwie osoby. Najmłodsza córka Kniggów miała osiem miesięcy. Baron miał plan gotowy wcześniej. Nocowali w majątkach, nigdy na wozach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
-Co działo się wtedy w samej wsi, nie wiemy. Nie znaleźliśmy żadnej relacji.
+Co działo się wtedy w samej wsi, nie wiemy. Nie znaleźliśmy żadnej relacji. Jest tylko jeden ślad. Rolnik Robert Giessl z Neu-Grunau miał 58 lat i służył w Volkssturmie. Tak nazywały się oddziały, do których pod koniec wojny wcielano cywilów. Po wojnie szukał go niemiecki Czerwony Krzyż. Ostatni raz wiedziano o nim w styczniu 1945 roku w Poznaniu. [73](https://archive.org/details/vs-pom_20260905)
 
 ## 1945–1989 · Nowe Gronowo
 
@@ -258,6 +284,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 VIII 1863** — Nauczyciel Schmidt, na próbę. [19](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=225)
 
+**1 XI 1867** — Ślub Carla Dupslaffa. Po ośmiu tygodniach żona odchodzi. [68](https://archive.org/details/pbc.gda.pl.Nr_031_75417/page/n6)
+
 **1868** — Szewc Fauck odchodzi latem. [35](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=188)
 
 **24 III 1869** — Kolonia Wedelshof dołącza do gminy. [15](https://www.digitale-sammlungen.de/de/view/bsb11039417?page=94)
@@ -270,13 +298,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — 142 uczniów w jednej klasie. [20](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up)
 
+**17 V 1894** — Zapowiedź licytacji: maciora, bryczka i maszyna do szycia. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
+
 **1898** — Odznaka dla dróżnika Diekerta. [43](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297)
 
 **19 X 1915** — Alfred Herfort powołany do wojska. [44](https://archive.org/details/IA41544323_0066)
 
 **1 V 1927** — Trzy klasy, 86 dzieci. [22](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
+**28 III 1930** — Franz Fritz szuka przez gazetę adresu Winterów. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.13.15737288/page/n13)
+
 **7 VI 1930** — Pożar u Merdela. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
+
+**I 1945** — Ostatni ślad rolnika Roberta Giessla, w Poznaniu. [73](https://archive.org/details/vs-pom_20260905)
 
 **25 I 1945** — Fryderyka Kalla wyjeżdża z rodziną barona. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
@@ -343,6 +377,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Rose i Moritz Fauck** — szewc i jego żona, 1868–1871
 
+**Johanna Auguste Zell i Carl Dupslaff** — rozstali się osiem tygodni po ślubie z 1867 roku
+
 **Eva Lettau** — wdowa, pożyczyła trzysta marek
 
 **Johann i Mathilde Murkowscy** — on wyjechał do Ameryki
@@ -359,9 +395,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Merdel** — gospodarz, 1930 rok
 
+**Franz Fritz** — szukał adresu dawnego osadnika, 1930 rok
+
 **Ernst Birkholz** — dziecko, 1896–1897
 
 **Fryderyka Kalla** — kucharka w pałacu, wspomnienia z 2001 roku
+
+**Robert Giessl** — rolnik, zaginiony w styczniu 1945 roku
 
 **Wilhelm Knigge** — baron, właściciel Grunau
 
@@ -661,6 +701,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 67. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+68. [Öffentlicher Anzeiger, dodatek do Amtsblatt Marienwerder, 1869, nr 31](https://archive.org/details/pbc.gda.pl.Nr_031_75417/page/n6) · DE  
+   S. 613, nr 75: kolonista Carl Dupslaff z Neu Grunau pozywa o rozwód żonę Johannę Auguste z domu Zell; sąd we Flatow, 30 IV 1869. — Odczyt ze skanu · XII 2026
+
+69. [Öffentlicher Anzeiger, dodatek do Amtsblatt Marienwerder, 8 IX 1869, nr 36](https://archive.org/details/pbc.gda.pl.Nr_036_1_75430/page/n3) · DE  
+   Nr 68: to samo wezwanie wydrukowane drugi raz. — Odczyt ze skanu · XII 2026
+
+70. [Der Gesellige, Graudenz, 12 V 1894, nr 109](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5) · DE  
+   Ogłoszenie komornika z Pr. Friedland z 10 V 1894: licytacja w Neu Grunau 17 maja, zbiórka u gospodzkiego Kellera. — Odczyt ze skanu · XII 2026
+
+71. [Thorner Presse, 19 X 1898, nr 245](https://archive.org/details/kpbc.umk.pl.KM_01427_1898_245_160602/page/n1) · DE  
+   Odznaczenia: dróżnik w stanie spoczynku Diekert w Seelow, powiat Lebus, wcześniej w Neu-Grunau. — Odczyt ze skanu · XII 2026
+
+72. [„Ostland”, 28 III 1930, nr 13](https://archive.org/details/dlibra.bibliotekaelblaska.pl.13.15737288/page/n13) · DE  
+   Ogłoszenie: Franz Fritz z Neu-Grunau szuka adresu osadnika Hermanna Wintera, dawniej w Kl. Zirkwitz. — Odczyt ze skanu · XII 2026
+
+73. [Lista zaginionych niemieckiego Czerwonego Krzyża, tom VB, s. 565 (Volkssturm powiatu Flatow)](https://archive.org/details/vs-pom_20260905) · DE  
+   Robert Giessl, rolnik, ur. 29 IV 1886, Neu-Grunau; Poznań, styczeń 1945. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

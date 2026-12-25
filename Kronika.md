@@ -186,7 +186,7 @@ Gdyby umowy z 1846 roku trwały pełne sto lat, skończyłyby się właśnie w
 
 ### Nazwa i powiat
 
-W 1947 roku ustalono urzędowo polską nazwę: Nowe Gronowo. [48](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Wieś należała jeszcze do powiatu złotowskiego. W 1971 roku gazeta podaje przy niej Złotów, w marcu 1972 już Człuchów. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70773) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71539)
+W 1947 roku ustalono urzędowo polską nazwę: Nowe Gronowo. [48](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Wieś należała jeszcze do powiatu złotowskiego. W 1971 roku gazeta podaje przy niej Złotów, w marcu 1972 już [Człuchów](https://adamzorib.github.io/czluchow/). [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70773) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71539)
 
 ### Olimpiada i głosowanie przed dziesiątą
 

@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1845 · Zanim powstała wieś
 
-Nowe Gronowo leży w gminie Debrzno, trzy i pół kilometra od [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/). [2](https://www.polskawliczbach.pl/wies_Nowe_Gronowo) Do 1945 roku nazywało się Neu Grunau albo Neu-Grunau. Średniowiecznego dokumentu wieś nie ma i mieć nie może. Ta wieś zaczęła się w 1845 roku. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644)
+Nowe Gronowo leży w gminie [Debrzno](https://adamzorib.github.io/debrzno/), trzy i pół kilometra od [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/). [2](https://www.polskawliczbach.pl/wies_Nowe_Gronowo) Do 1945 roku nazywało się Neu Grunau albo Neu-Grunau. Średniowiecznego dokumentu wieś nie ma i mieć nie może. Ta wieś zaczęła się w 1845 roku. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644)
 
 ### Las na granicy
 
@@ -419,7 +419,7 @@ Przez tutejszą pocztę szły listy do Nowego Gronowa. [31](https://www.digitale
 
 Tak nazywał się las, który około 1800 roku sięgał aż do dzisiejszej wsi. [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wzdłuż torów
 

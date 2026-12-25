@@ -419,7 +419,7 @@ Przez tutejszą pocztę szły listy do Nowego Gronowa. [31](https://www.digitale
 
 Tak nazywał się las, który około 1800 roku sięgał aż do dzisiejszej wsi. [4](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
-**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Słupia](https://adamzorib.github.io/slupia/) · [Płonica](https://adamzorib.github.io/plonica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Dębnica](https://adamzorib.github.io/debnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer wzdłuż torów
 

@@ -462,7 +462,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1864 | 432 | Rok spisu przyjęty z porównania, liczba z książki z 1868 roku. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n69/mode/1up) |
+| 1864 | 432 | Druk z 1868 roku. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n69/mode/1up) |
 | 1867 | 493 | [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) |
 | 1871 | 538 | 90 domów. Najwięcej w znanych spisach. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) |
 | 1885 | 509 | [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=182) |

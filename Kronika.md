@@ -112,6 +112,16 @@ W maju 1877 roku otwarto przystanek w [Bukowie](https://adamzorib.github.io/bu
 
 Jesienią 1878 roku na ospę chorowały owce gospodzkiego Kellera. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77366506) Wieś miała więc już gospodę.
 
+### Łóżko i wesele
+
+W 1883 roku Paul Wegner chciał wykreślić stare długi z księgi, w której zapisywano, kto ma jakie prawa do ziemi. Jego gospodarstwo wciąż było coś winne pannie Rink. Miała dostać 51 talarów i 25 srebrnych groszy, łóżko za piętnaście talarów i wesele za pięć. Najpewniej tak zapisano jej udział w rodzinnym gospodarstwie. Panna Rink była jednak w Ameryce. Sąd wezwał ją przez gazetę na 12 lipca. Wezwał też parobka Friedricha Rinka, najpewniej jej krewnego. On też był w Ameryce i miał zapisaną taką samą sumę. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMU2HM4W4RN2NRCHAN4GNPX7XD2VYNKK?issuepage=10)
+
+![Wezwanie do Ameryki](assets/u_lozko1883.webp)
+
+Paul Wegner pozywa pannę Rink, która mieszka w Ameryce. Dziennik urzędowy z 10 maja 1883 roku. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMU2HM4W4RN2NRCHAN4GNPX7XD2VYNKK?issuepage=10)
+
+Jedenaście lat później to samo zrobił Gottlieb Klebs. Johanna Falk, córka gospodarza, miała zapisane sto talarów, utrzymanie i pościel. Gdzie mieszka, nikt nie wiedział. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53JG3DF2M7A2H7M3MMWOG6GA55IW35ZP?issuepage=8) Czy obie kobiety dowiedziały się o tych sprawach, nie wiemy.
+
 ### „Teraz w Ameryce”
 
 Johann Murkowski pożyczył od wdowy Evy Lettau trzysta marek. 19 maja 1885 roku sąd ogłosił, że wdowa żąda zwrotu i sześciu procent odsetek od 11 marca 1884 roku, a dłużnik jest „w Ameryce, w nieznanym miejscu”. [40](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=728)
@@ -156,6 +166,16 @@ W 1898 roku dróżnik Diekert z Neu-Grunau dostał Powszechną Odznakę Honor
 
 Lista odznaczonych kolejarzy, a na niej dróżnik Diekert. [44](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297)
 
+### Kolonia na sprzedaż
+
+W 1902 roku zbankrutował niejaki Richter. 16 maja 1903 roku o wpół do jedenastej jego wierzyciele mieli zdecydować w sądzie w Złotowie, czy wolno sprzedać bez licytacji „kolonię Neu Grunau”. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38) Całej wsi nie dało się raczej sprzedać. Może chodziło o ziemię, którą mieszkańcy dzierżawili od dworu na sto lat. Ogłoszenie tego nie wyjaśnia. Kim był Richter i kto kupił, też nie wiemy.
+
+### Poseł w rozrzuconej wsi
+
+W niedzielę 19 sierpnia 1906 roku po południu do wsi przyjechał poseł Böckler. Należał do partii antysemitów, czyli ludzi, którzy z wrogości do Żydów zrobili program polityczny. Zebranie prowadził nauczyciel Gehrke. Tym razem poseł mówił o podatkach. Wieczorem to samo powtórzył w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2)
+
+Znamy to tylko z gazety, która go popierała. Dlatego jej słowom o tłumie i oklaskach lepiej nie ufać. Zostawiła jednak dobry opis miejsca: „wieś kolonistów, rozrzucona daleko po okolicy”. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2) Trzy lata wcześniej sąd ukarał Böcklera [grzywną za zniesławienie](https://adamzorib.github.io/czluchow/#syn1900).
+
 ### Dwa języki
 
 W 1910 roku wieś miała 456 mieszkańców. Prawie wszyscy, 428 osób, podali język niemiecki. Polski podało dwadzieścia osiem, sami katolicy. [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n29/mode/1up)
@@ -173,6 +193,10 @@ W indeksie list strat z I wojny światowej znaleźliśmy 104 wpisy z Neu Gru
 Alfred Herfort urodził się we wsi 18 czerwca 1896 roku. Chodził do szkoły w Charlottenburgu, dziś w Berlinie. W 1915 roku powołano go stamtąd do wojska. Pod Verdun granat ręczny zranił go w lewą nogę i rękę. Trafił do francuskiej niewoli. Wrócił pod koniec lutego 1920 roku, a w 1926 został lekarzem. [45](https://archive.org/details/IA41544323_0066)
 
 ## 1918–1945 · Coraz mniej ludzi
+
+### Nowe nazwisko
+
+Friedrich Wilhelm Kukuk urodził się we wsi 24 marca 1901 roku i był tu rolnikiem. „Kuckuck” to po niemiecku kukułka. 28 września 1922 roku minister sprawiedliwości w Berlinie pozwolił mu zmienić nazwisko. Od tej pory mógł się nazywać Templin. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LFPWIDLLCJLNJYK4ZEGSLKPUD5YZM3KW?issuepage=5) Dlaczego wybrał właśnie to, ogłoszenie nie mówi.
 
 ### Tylko Polakom
 
@@ -203,6 +227,10 @@ Spis szkół z 1 maja. Nagłówek i wiersze, wśród nich 274, Neu-Grunau. [23
 ![Ogień u Merdela](assets/pozar1930.webp)
 
 Gazeta „Deutsche Rundschau” z 15 czerwca. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
+
+### Mleko w Mosinach
+
+3 marca 1931 roku rolnicy założyli w [Mosinach](https://adamzorib.github.io/mosiny/#mleko1931) spółdzielnię, która miała wspólnie sprzedawać mleko. W trzyosobowym zarządzie był gospodarz Karl Powelski z Nowego Gronowa. Drugi członek mieszkał w Myśligoszczy, trzeci w Mosinach. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
 
 ### Wieś bez środka
 
@@ -236,7 +264,7 @@ Gdyby umowy z 1846 roku trwały pełne sto lat, skończyłyby się właśnie w
 
 ### Nazwa i powiat
 
-W 1947 roku ustalono urzędowo polską nazwę: Nowe Gronowo. [50](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Wieś należała jeszcze do powiatu złotowskiego. W 1971 roku gazeta podaje przy niej Złotów, w marcu 1972 już [Człuchów](https://adamzorib.github.io/czluchow/). [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70773) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71539)
+W 1947 roku ustalono urzędowo polską nazwę: Nowe Gronowo. [50](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Wieś należała jeszcze do powiatu złotowskiego. W 1971 roku gazeta podaje przy niej Złotów, w marcu 1972 już Człuchów. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70773) [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71539)
 
 Zmieniały się też mniejsze urzędy. W 1948 roku wieś należała do gminy Gronowo. [51](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1954 roku połączono ją ze [Starym Gronowem](https://adamzorib.github.io/stare-gronowo/) w jedną gromadę. [52](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Uchwała z 1972 roku przydzieliła ją do nowej gminy [Debrzno](https://adamzorib.github.io/debrzno/). [53](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) Tak jest do dziś.
 
@@ -330,6 +358,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 V 1877** — Otwarto przystanek w Bukowie. [34](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
 
+**12 VII 1883** — Termin w sądzie w sprawie łóżka i wesela panny Rink. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMU2HM4W4RN2NRCHAN4GNPX7XD2VYNKK?issuepage=10)
+
 **19 V 1885** — Wdowa Lettau pozywa dłużnika w Ameryce. [40](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=728)
 
 **1887** — 142 uczniów w jednej klasie. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up)
@@ -340,9 +370,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1898** — Odznaka dla dróżnika Diekerta. [44](https://www.digitale-sammlungen.de/de/view/bsb11851813?page=297)
 
+**16 V 1903** — Termin zebrania wierzycieli Richtera w sprawie sprzedaży kolonii. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38)
+
+**19 VIII 1906** — We wsi przemawia poseł Böckler. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2)
+
 **23 III 1915** — Termin przymusowej licytacji ziemi M. Josepha. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_062_168939/page/n15)
 
 **19 X 1915** — Alfred Herfort powołany do wojska. [45](https://archive.org/details/IA41544323_0066)
+
+**28 IX 1922** — Rolnik Kukuk może się nazywać Templin. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LFPWIDLLCJLNJYK4ZEGSLKPUD5YZM3KW?issuepage=5)
 
 **23 III 1924** — Lucht sprzedaje gospodarstwo w Kamieniu, tylko Polakom. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74334579/page/n7)
 
@@ -351,6 +387,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 III 1930** — Franz Fritz szuka przez gazetę adresu Winterów. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.13.15737288/page/n13)
 
 **7 VI 1930** — Pożar u Merdela. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
+
+**3 III 1931** — Karl Powelski w zarządzie mleczarni w Mosinach. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
 
 **I 1945** — Ostatni ślad rolnika Roberta Giessla, w Poznaniu. [82](https://archive.org/details/vs-pom_20260905)
 
@@ -452,6 +490,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Lucht** — sprzedawał przez gazetę gospodarstwo w Kamieniu, 1924 rok
 
 **Franz Fritz** — szukał adresu dawnego osadnika, 1930 rok
+
+**Friedrich Wilhelm Kukuk** — rolnik, zmienił nazwisko na Templin
+
+**Karl Powelski** — gospodarz, w zarządzie mleczarni w Mosinach
 
 **Ernst Birkholz** — dziecko, 1896–1897
 
@@ -826,6 +868,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Komisarz Wyborczy w Słupsku III, postanowienie nr 101/2023 z 26 IV 2023](https://slupsk.kbw.gov.pl/uploaded_files/1682585390_postanowienie1012023-debrznoobwody.pdf) · PL  
    Obwód nr 10: Boboszewo, Buka, Drozdowo i Nowe Gronowo. Lokal: świetlica wiejska, Nowe Gronowo 27. — Sprawdzono ze źródłem · XII 2026
+
+91. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 10 V 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMU2HM4W4RN2NRCHAN4GNPX7XD2VYNKK?issuepage=10) · DE  
+   S. 10, dwa wezwania do sądu w Złotowie: Paul Wegner przeciw pannie Rink i Friedrichowi Rinkowi w Ameryce. — Odczyt ze skanu · XII 2026
+
+92. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 17 X 1894](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53JG3DF2M7A2H7M3MMWOG6GA55IW35ZP?issuepage=8) · DE  
+   S. 8, wezwanie do sądu w Złotowie: Gottlieb Klebs przeciw Johannie Falk. — Odczyt ze skanu · XII 2026
+
+93. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 IV 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38) · DE  
+   S. 38, sąd w Złotowie, 2 IV: zebranie wierzycieli w sprawie upadłości Richtera. — Odczyt ze skanu · XII 2026
+
+94. [Staatsbürger-Zeitung, 23 VIII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2) · DE  
+   S. 2: poseł Böckler w Nowym i Starym Gronowie. Gazeta antysemicka, chwali własnego człowieka. — Odczyt ze skanu · XII 2026
+
+95. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 10 XI 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LFPWIDLLCJLNJYK4ZEGSLKPUD5YZM3KW?issuepage=5) · DE  
+   S. 5, sąd w Złotowie, 3 XI: zgoda na zmianę nazwiska Kukuk na Templin. — Odczyt ze skanu · XII 2026
+
+96. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 31 III 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23) · DE  
+   S. 23, rejestr spółdzielni sądu w Człuchowie, 18 III: mleczarnia w Mosinach, statut z 3 III. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

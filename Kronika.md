@@ -268,6 +268,14 @@ W 1947 roku ustalono urzędowo polską nazwę: Nowe Gronowo. [50](https://polo
 
 Zmieniały się też mniejsze urzędy. W 1948 roku wieś należała do gminy Gronowo. [51](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1954 roku połączono ją ze [Starym Gronowem](https://adamzorib.github.io/stare-gronowo/) w jedną gromadę. [52](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Uchwała z 1972 roku przydzieliła ją do nowej gminy [Debrzno](https://adamzorib.github.io/debrzno/). [53](https://polona.pl/preview/85e7bcd4-4a35-44cb-8e9e-0b00351c6536) Tak jest do dziś.
 
+### Zabrane radio
+
+W lipcu 1966 roku do rolnika z Nowego Gronowa przyszedł poborca po zaległe podatki. Rolnik pokazał dowody wpłat. Poborca uznał tylko te z bieżącego roku i zajął radio na poczet długu. Całą sprawę znamy z listu rolnika i z felietonu w gazecie. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66389)
+
+Rolnik pojechał do urzędu w Starym Gronowie. Za drugim razem przywiózł dowody wpłat od 1960 roku. Wszystko się zgadzało, ale usłyszał, że potrzebne są jeszcze nakazy płatnicze. Za trzecim razem miał już nakazy i kwity od 1958 roku. Obiecano mu, że sprawa się wyjaśni. Mimo to 10 października poborca zabrał radio. Powiedział, że rolnik może je sobie kupić na licytacji. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66389)
+
+Do powiatu, do Złotowa, dwa razy pojechała żona rolnika. Okazało się, że urzędnicy pomylili się w 1961 roku. Za oddanie radia chcieli jednak 200 złotych kosztów. Po skardze w komitecie partii obiecali odesłać je 17 października, ale nie odesłali. Pod koniec miesiąca gazeta zapytała urząd, jak wynagrodzi rolnikowi straty. Do połowy grudnia nie dostała odpowiedzi. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66389) Jak sprawa się skończyła, nie wiemy.
+
 ### Olimpiada i głosowanie przed dziesiątą
 
 W styczniu 1970 roku gazeta wymieniła troje zwycięzców wojewódzkich eliminacji Olimpiady Wiedzy Rolniczej. Jednym z nich był Zenon Rumiński z Nowego Gronowa. Mieli szansę wystąpić w finale w telewizji. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188)
@@ -292,6 +300,12 @@ Antoni Madej przyszedł tu w 1972 roku. Kupił gospodarstwo, które jego ojcie
 
 ## Od 1989 · Najprostsza bruzda
 
+### Wiatr ukradł stodołę
+
+W poniedziałek 31 stycznia 2000 roku, kilka minut po dwunastej, wiatr uniósł w Nowym Gronowie stodołę. Miała 24 metry długości i stała od dwudziestu lat. Przeleciała nad domem, sklepem i ulicą, uderzyła w drzewo i spadła na pole, około sześćdziesięciu metrów dalej. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59841)
+
+Uszkodziła dach domu i zrobiła dużą dziurę w dachu sklepu. Sklep był akurat zamknięty. Obok została stara, pochylona szopa, którą osłoniły drzewa. Sąsiedzi pomagali sprzątać to, co zostało ze stodoły. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59841)
+
 ### Od tokarza do rolnika
 
 Stanisław Kosiarkiewicz był do 1978 roku tokarzem w Debrznie. Potem kupił na kredyt niecałe dziesięć hektarów. Pierwszy ciągnik był cztery lata starszy od niego. Maszyny kupował ze złomu. W 2000 roku gospodarował z rodziną na ponad stu pięćdziesięciu hektarach. „Więcej napracowałem się kiedyś na dziewięciu hektarach” niż teraz, mówił. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59942)
@@ -308,6 +322,10 @@ Zaraz potem bronił tytułu w kraju. Znajomy chciał z nim porozmawiać i wsi
 
 Na początku 2002 roku firma chciała otworzyć pakowalnię śmieci w dawnej jednostce wojskowej w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Mieszkańcy obu wsi się sprzeciwili. Do rady gminy trafił protest na piśmie. W lutym firma się wycofała. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
 
+### Rzepak gigant
+
+W czerwcu 2006 roku gazeta pokazała zdjęcie rzepaku z pola w Nowym Gronowie. Napisała, że rzepak zwykle sięga do kolan, a w tym można się schować „jak w krzakach”. Na polach tego samego rolnika rosło też siedemnaście innych odmian rzepaku i trzynaście rodzajów zbóż. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81588)
+
 ### Cukierki z nieba
 
 W czerwcu 2007 roku rada sołecka urządziła pierwszy festyn. Motolotnia zrzuciła dzieciom cukierki. Przygotowano ławki dla 130 osób i trzeba było dostawiać. „Nic się do tej pory nie działo. Chcielibyśmy, żeby Nowe Gronowo wreszcie zaistniało”, mówił sołtys Zdzisław Teter. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
@@ -315,6 +333,10 @@ W czerwcu 2007 roku rada sołecka urządziła pierwszy festyn. Motolotnia zrzu
 Zaistniało. Rok później wieś wygrała turniej siatkówki pięciu sołectw, a jesienią 2009 roku prowadziła w turniejach sołectw gminy Debrzno. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583) [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
 Latem 2010 roku turniej siatkówki sołectw odbył się w Nowym Gronowie. Zagrało siedem drużyn, a gospodarze byli trzeci. Rada sołecka i mieszkańcy poczęstowali wszystkich kiełbaskami i słodyczami. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82634)
+
+### Czerwona farba
+
+Jesienią 2007 roku kilkanaście kobiet z gminy Debrzno uczyło się pierwszej pomocy. W pierwszej grupie były osoby z Nowego Gronowa. „Ranna” kobieta miała na ręce czerwoną farbę zamiast krwi. Do sąsiedniego Starego Gronowa karetka jechała czasem dwadzieścia albo trzydzieści minut. Dlatego w każdym sołectwie miały być przynajmniej dwie osoby, które umieją pomóc, zanim przyjedzie. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82268)
 
 ### Świetlica pod numerem 27
 
@@ -400,6 +422,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Wspólna gromada ze Starym Gronowem. [52](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
+**10 X 1966** — Poborca zabiera rolnikowi radio. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66389)
+
 **I 1970** — Zenon Rumiński wśród zwycięzców wojewódzkiej Olimpiady Wiedzy Rolniczej. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188)
 
 **II 1971** — Dziewięć sekcji straży gasi stodołę. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70773)
@@ -412,11 +436,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1989** — Sołtys Madej kandyduje do Sejmu. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4003)
 
+**31 I 2000** — Wiatr przenosi stodołę. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59841)
+
 **2002** — Krzysztof Kosiarkiewicz mistrzem Polski w orce. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
 **II 2002** — Firma rezygnuje z pakowalni śmieci. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
 
+**VI 2006** — Gazeta pokazuje bardzo wysoki rzepak. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81588)
+
 **VI 2007** — Cukierki z motolotni. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
+
+**XI 2007** — Gazeta opisuje kurs pierwszej pomocy. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82268)
 
 **2008** — Wygrany turniej siatkówki. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583)
 
@@ -886,6 +916,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 31 III 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23) · DE  
    S. 23, rejestr spółdzielni sądu w Człuchowie, 18 III: mleczarnia w Mosinach, statut z 3 III. — Odczyt ze skanu · XII 2026
+
+97. [Głos Koszaliński / Głos Słupski, nr 299 z 15 XII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66389) · PL  
+   S. 5, felieton o urzędach oparty na liście rolnika z Nowego Gronowa: radio zabrane za podatki, chociaż miał dowody wpłat. — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 II 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59841) · PL  
+   S. 1 i 2, „Wiatr ukradł stodołę”: w poniedziałek po godzinie 12 wiatr przeniósł stodołę o około 60 metrów. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 VI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81588) · PL  
+   S. 6: rzepak gigant na polu w Nowym Gronowie. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 XI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82268) · PL  
+   S. 8: kurs pierwszej pomocy „Sąsiedzka pomoc” dla mieszkańców wsi z gminy Debrzno. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

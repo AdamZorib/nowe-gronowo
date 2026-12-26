@@ -110,7 +110,7 @@ Spis ludności. W wierszu 26 Grunau (Neu): 90 domów i 538 osób. [24](https:
 
 W maju 1877 roku otwarto przystanek w [Bukowie](https://adamzorib.github.io/bukowo/), na północnym skraju tutejszych pól. [35](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) Linia przecięła wieś ukosem. Tor był starszy niż przystanek. Kolej ze Złotowa do Chojnic miała ruszyć 15 listopada 1871 roku. [103](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=720) W 1878 roku strażnice od 232 do 235 należały do tego samego okręgu pocztowego co Neu Grunau. [34](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=89) Linia istnieje do dziś. Przystanek nazywa się teraz Bukowo Człuchowskie. [50](https://commons.wikimedia.org/wiki/File:BukowoCz%C5%82uchowskieTrainStop.jpg)
 
-Jesienią 1878 roku na ospę chorowały owce gospodzkiego Kellera. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77366506) Wieś miała więc już gospodę.
+Jesienią 1878 roku na ospę chorowały owce karczmarza Kellera. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77366506) Wieś miała więc już gospodę.
 
 ### Łóżko i wesele
 
@@ -150,7 +150,7 @@ W czwartek 17 maja 1894 roku o dziesiątej rano komornik z Debrzna miał spr
 
 Ogłoszenie komornika z maja 1894 roku. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
 
-Pewnie tak wyglądał dobytek jednej rodziny. Czyj był, ogłoszenie nie mówi. Kupujący mieli się zebrać u gospodzkiego Kellera i płacić gotówką. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
+Pewnie tak wyglądał dobytek jednej rodziny. Czyj był, ogłoszenie nie mówi. Kupujący mieli się zebrać u karczmarza Kellera i płacić gotówką. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
 
 ### Dwadzieścia pięć marek na dzwony
 
@@ -172,7 +172,27 @@ We wsi był kiedyś mały punkt pocztowy. 23 stycznia 1900 roku go zlikwidowano
 
 ### Kolonia na sprzedaż
 
-W 1902 roku zbankrutował niejaki Richter. 16 maja 1903 roku o wpół do jedenastej jego wierzyciele mieli zdecydować w sądzie w Złotowie, czy wolno sprzedać bez licytacji „kolonię Neu Grunau”. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38) Całej wsi nie dało się raczej sprzedać. Może chodziło o ziemię, którą mieszkańcy dzierżawili od dworu na sto lat. Ogłoszenie tego nie wyjaśnia. Kim był Richter i kto kupił, też nie wiemy.
+W listopadzie 1902 roku ogłoszono upadłość Olgi Richter. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2X3O7ONRP3O57L2SE5LC3LNSB6XRKV2?issuepage=25) Była wdową po Hermannie Richterze, właścicielu Wedelshofu. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12) 16 maja 1903 roku o wpół do jedenastej wierzyciele mieli zdecydować w sądzie w Złotowie, czy wolno sprzedać bez licytacji „kolonię Neu Grunau”. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38) Całej wsi nie dało się raczej sprzedać. Może chodziło o ziemię, którą mieszkańcy dzierżawili od dworu na sto lat. Ogłoszenie tego nie wyjaśnia. Kto kupił, też nie wiemy.
+
+### Nazwisko w księdze
+
+W lutym 1873 roku Karl i Henriette Dupslaff sprzedali grunt w Nowym Gronowie. Kupił go Hermann Richter z Wedelshofu. Umowę spisał notariusz. Według pozwu Dupslaffowie zaraz potem wyjechali do Ameryki. Ziemi na kupca nie przepisali. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12)
+
+Richter umarł w grudniu 1887 roku. Kilka lat później cały spadek przypadł wdowie Oldze. Kiedy zbankrutowała, sprawa wróciła. W styczniu 1904 roku adwokat ze Złotowa, który zarządzał jej majątkiem, pozwał Dupslaffów przez gazetę. Mieli się zgodzić, żeby grunt zapisano na Olgę. Termin wyznaczono w Chojnicach, na 8 kwietnia o dziewiątej rano. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12)
+
+![Pozew przeciw Dupslaffom](assets/dupslaff1904.webp)
+
+Początek ogłoszenia z 18 stycznia 1904 roku. Umowa sprzedaży była z 21 lutego 1873 roku. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12)
+
+Od sprzedaży minęło prawie trzydzieści jeden lat. Adresu Dupslaffów nikt nie znał. Wcześniej mieszkali w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12) Czy Karl był tym samym człowiekiem, od którego żona odeszła osiem tygodni po ślubie, nie wiemy.
+
+### Dzieci karczmarza
+
+August Keller był we wsi karczmarzem. W marcu 1904 roku już nie żył. Handlarz bydła Karl Timm z Linde, najpewniej dzisiejszej Lipki, chciał od jego rodziny 2088 marek. Chodziło o jakieś wspólne interesy. Odsetki liczył od lipca 1893 roku. Pozwał wdowę Karoline i ośmioro dzieci. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74RU7AC5GDCUMQ5NFOU6NYZWJPQNJQL?issuepage=14)
+
+Z pozwu widać, gdzie wtedy mieszkały. Julius pracował w Berlinie przy tramwajach elektrycznych. Albert był tam pomocnikiem w handlu. Auguste mieszkała w Köpenick, dziś to część Berlina. Hulda wyszła za nauczyciela i mieszkała w Charlottenburgu. August był rzeźnikiem w Linde. W Nowym Gronowie zostali Hermann i niepełnoletnia Bertha. Wilhelm był w Ameryce, ale nikt nie wiedział gdzie. To jego sąd w Chojnicach wzywał przez gazetę, na 10 czerwca. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74RU7AC5GDCUMQ5NFOU6NYZWJPQNJQL?issuepage=14)
+
+W pozwie Hulda nosi nazwisko Herfarth. Jej mąż to najpewniej nauczyciel Gustav Herfort. Kiedyś mieszkał w Nowym Gronowie, potem w Charlottenburgu. W 1891 roku ubezpieczył się na życie. W 1914 roku towarzystwo ogłosiło, że jego polisa zaginęła. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z7L7TFDOCNBLKJ46FSEU22GZMR6HDVJM?issuepage=9) Alfred Herfort, ranny pod Verdun, mógł być ich synem. Dowodu nie mamy.
 
 ### Poseł w rozrzuconej wsi
 
@@ -183,6 +203,12 @@ Znamy to tylko z gazety, która go popierała. Dlatego jej słowom o tłumie i
 ### Dwa języki
 
 W 1910 roku wieś miała 456 mieszkańców. Prawie wszyscy, 428 osób, podali język niemiecki. Polski podało dwadzieścia osiem, sami katolicy. [29](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n29/mode/1up)
+
+### Spadkobierca z Albuquerque
+
+Na ziemi Karla Schulza w Nowym Gronowie był zapisany dług: 90 marek dla prawnika Brachvogla. Na ziemi Karla Templina był drugi, 921 marek. Obaj gospodarze mówili, że długi dawno spłacono, jeszcze za życia prawnika. Brakowało jednak pokwitowania, z którym można je było wykreślić. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XRAJ6LTD22VHP4HJU27ELOHYBNA3Y2?issuepage=11) [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FPYA3BQD7BBONX2R5VBSVBFAALICP6BP?issuepage=14)
+
+W maju 1913 roku pozwali więc jednego ze spadkobierców, Hermanna Alberta Brachvogla. Mieszkał kiedyś w Albuquerque. Miasto o tej nazwie leży w Stanach Zjednoczonych. Gdzie był teraz, nikt nie wiedział. Sąd w Złotowie wzywał go w sprawie Schulza na 30 lipca, na dziesiątą rano. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XRAJ6LTD22VHP4HJU27ELOHYBNA3Y2?issuepage=11) Jak to się skończyło, nie wiemy.
 
 ### Trzy terminy w sądzie
 
@@ -200,7 +226,7 @@ Alfred Herfort urodził się we wsi 18 czerwca 1896 roku. Chodził do szkoły w
 
 ### Nowe nazwisko
 
-Friedrich Wilhelm Kukuk urodził się we wsi 24 marca 1901 roku i był tu rolnikiem. „Kuckuck” to po niemiecku kukułka. 28 września 1922 roku minister sprawiedliwości w Berlinie pozwolił mu zmienić nazwisko. Od tej pory mógł się nazywać Templin. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LFPWIDLLCJLNJYK4ZEGSLKPUD5YZM3KW?issuepage=5) Dlaczego wybrał właśnie to, ogłoszenie nie mówi.
+Friedrich Wilhelm Kukuk urodził się we wsi 24 marca 1901 roku i był tu rolnikiem. „Kuckuck” to po niemiecku kukułka. 28 września 1922 roku minister sprawiedliwości w Berlinie pozwolił mu zmienić nazwisko. Od tej pory mógł się nazywać Templin. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LFPWIDLLCJLNJYK4ZEGSLKPUD5YZM3KW?issuepage=5) Dlaczego wybrał właśnie to, ogłoszenie nie mówi. Takie nazwisko było już we wsi. W 1913 roku gospodarował tu Karl Templin. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FPYA3BQD7BBONX2R5VBSVBFAALICP6BP?issuepage=14) Czy byli rodziną, nie wiemy.
 
 ### Tylko Polakom
 
@@ -235,6 +261,10 @@ Gazeta „Deutsche Rundschau” z 15 czerwca. [48](https://archive.org/details/
 ### Mleko w Mosinach
 
 3 marca 1931 roku rolnicy założyli w [Mosinach](https://adamzorib.github.io/mosiny/#mleko1931) spółdzielnię, która miała wspólnie sprzedawać mleko. W trzyosobowym zarządzie był gospodarz Karl Powelski z Nowego Gronowa. Drugi członek mieszkał w Myśligoszczy, trzeci w Mosinach. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
+
+### Sto sześćdziesiąt cztery punkty
+
+W grudniu 1935 roku gazety podały wyniki mistrzostw Niemiec w strzelaniu z broni małokalibrowej. Porównano w nich wyniki nadesłane z okręgów. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNOPJLZFQW64DIIUQKZZPLVMDQ5KHM3Z?issuepage=10) Wśród młodych strzelców wygrał E. Zins. Miał 164 punkty, o piętnaście więcej niż mistrz Wirtembergii. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3EPZNG7XOOIG3YBI7PPZLLND4NPFMRQ7?issuepage=6) Należał do oddziału strzeleckiego „Neu-Grunau (Pommern)”. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNOPJLZFQW64DIIUQKZZPLVMDQ5KHM3Z?issuepage=10) To najpewniej Nowe Gronowo. Powiat złotowski nie należał jeszcze wtedy do prowincji Pomorze. Sportowcy mieli jednak własne okręgi. W okręgu Pomorze grała na przykład drużyna piłkarska z Piły, stolicy tutejszej prowincji. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EXNSDV6RPSIFBS732GT2DA6LIPVUTKFS?issuepage=4) Innej wsi Neu Grunau w tych stronach nie znaleźliśmy. Imienia gazety nie podały. Prasa była wtedy pod kontrolą władzy.
 
 ### Wieś bez środka
 
@@ -404,9 +434,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 I 1900** — Koniec punktu pocztowego we wsi. [33](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=64)
 
-**16 V 1903** — Termin zebrania wierzycieli Richtera w sprawie sprzedaży kolonii. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38)
+**16 V 1903** — Termin zebrania wierzycieli Olgi Richter w sprawie sprzedaży kolonii. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38)
+
+**18 I 1904** — Pozew w sprawie gruntu sprzedanego w 1873 roku. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12)
+
+**III 1904** — Pozew przeciw rodzinie karczmarza Kellera. Jeden syn jest gdzieś w Ameryce. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74RU7AC5GDCUMQ5NFOU6NYZWJPQNJQL?issuepage=14)
 
 **19 VIII 1906** — We wsi przemawia poseł Böckler. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2)
+
+**V 1913** — Dwaj gospodarze pozywają spadkobiercę, który mieszkał w Albuquerque. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XRAJ6LTD22VHP4HJU27ELOHYBNA3Y2?issuepage=11) [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FPYA3BQD7BBONX2R5VBSVBFAALICP6BP?issuepage=14)
 
 **23 III 1915** — Termin przymusowej licytacji ziemi M. Josepha. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_062_168939/page/n15)
 
@@ -423,6 +459,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **7 VI 1930** — Pożar u Merdela. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
 
 **3 III 1931** — Karl Powelski w zarządzie mleczarni w Mosinach. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
+
+**XII 1935** — E. Zins, najpewniej stąd, wygrywa zawody młodych strzelców. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3EPZNG7XOOIG3YBI7PPZLLND4NPFMRQ7?issuepage=6)
 
 **I 1945** — Ostatni ślad rolnika Roberta Giessla, w Poznaniu. [83](https://archive.org/details/vs-pom_20260905)
 
@@ -923,7 +961,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8, wezwanie do sądu w Złotowie: Gottlieb Klebs przeciw Johannie Falk. — Odczyt ze skanu · XII 2026
 
 94. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 IV 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38) · DE  
-   S. 38, sąd w Złotowie, 2 IV: zebranie wierzycieli w sprawie upadłości Richtera. — Odczyt ze skanu · XII 2026
+   S. 38, sąd w Złotowie, 2 IV: zebranie wierzycieli w sprawie upadłości Olgi Richter. — Odczyt ze skanu · XII 2026
 
 95. [Staatsbürger-Zeitung, 23 VIII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2) · DE  
    S. 2: poseł Böckler w Nowym i Starym Gronowie. Gazeta antysemicka, chwali własnego człowieka. — Odczyt ze skanu · XII 2026
@@ -954,6 +992,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 VI 2006, nr 23](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586) · PL  
    S. 3: składki mieszkańców Starego i Nowego Gronowa na remont kościoła. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 I 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12) · DE  
+   S. 12, pozew zarządcy majątku Olgi Richter z Wedelshofu przeciw Karlowi i Henriette Dupslaff. Grunt Neu Grunau, karta 76. — Odczyt ze skanu · XII 2026
+
+106. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2X3O7ONRP3O57L2SE5LC3LNSB6XRKV2?issuepage=25) · DE  
+   S. 25, sąd w Złotowie, 3 XI 1902: upadłość Olgi Richter z Wedelshofu. Zarządcą jest adwokat Pyttlik. — Odczyt ze skanu · XII 2026
+
+107. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 14 III 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74RU7AC5GDCUMQ5NFOU6NYZWJPQNJQL?issuepage=14) · DE  
+   S. 14, pozew handlarza Timma przeciw spadkobiercom karczmarza Augusta Kellera z Neu Grunau. — Odczyt ze skanu · XII 2026
+
+108. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 X 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z7L7TFDOCNBLKJ46FSEU22GZMR6HDVJM?issuepage=9) · DE  
+   S. 9, zaginiona polisa nauczyciela Gustava Herforta „in Charlottenburg, früher in Neu Grunau”. — Odczyt ze skanu · XII 2026
+
+109. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 V 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XRAJ6LTD22VHP4HJU27ELOHYBNA3Y2?issuepage=11) · DE  
+   S. 11, Karl Schulz z Neu Grunau pozywa Hermanna Alberta Brachvogla, „früher in Albuquerque”. — Odczyt ze skanu · XII 2026
+
+110. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 31 V 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FPYA3BQD7BBONX2R5VBSVBFAALICP6BP?issuepage=14) · DE  
+   S. 14, Karl Templin z Neu Grunau pozywa tego samego Brachvogla. Grunt Neu Grunau, karta 75. — Odczyt ze skanu · XII 2026
+
+111. [Der Rottumbote, 23 XII 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3EPZNG7XOOIG3YBI7PPZLLND4NPFMRQ7?issuepage=6) · DE  
+   S. 6, wyniki zawodów w strzelaniu: „E. Zins-Neugrunau mit 164 Ringen”. Prasa kontrolowana przez władzę. — Odczyt ze skanu · XII 2026
+
+112. [Hamburger Tageblatt, 8 I 1936](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNOPJLZFQW64DIIUQKZZPLVMDQ5KHM3Z?issuepage=10) · DE  
+   S. 10, te same wyniki: „E. Zins, KKS-Abteilung Neu-Grunau (Pommern)”. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
+
+113. [Nationale Rundschau, Laupheimer Kurier, 3 XII 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EXNSDV6RPSIFBS732GT2DA6LIPVUTKFS?issuepage=4) · DE  
+   S. 4, wyniki piłkarskie według okręgów. W okręgu Pomorze („Gau Pommern”) gra Hertha Schneidemühl, czyli klub z Piły. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

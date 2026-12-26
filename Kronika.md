@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1845 · Zanim powstała wieś
 
-Nowe Gronowo leży w gminie Debrzno, trzy i pół kilometra od [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/). [2](https://www.polskawliczbach.pl/wies_Nowe_Gronowo) Do 1945 roku nazywało się Neu Grunau albo Neu-Grunau. Średniowiecznego dokumentu wieś nie ma i mieć nie może. Ta wieś zaczęła się w 1845 roku. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644)
+Nowe Gronowo leży w gminie Debrzno, trzy i pół kilometra od [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/). [2](https://www.polskawliczbach.pl/wies_Nowe_Gronowo) Do 1945 roku nazywało się Neu Grunau albo Neu-Grunau. Średniowiecznego dokumentu wieś nie ma, bo zaczęła się od ogłoszenia z 1845 roku. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644)
 
 ### Las na granicy
 
@@ -24,15 +24,13 @@ W sierpniu 1841 roku dziedzic Grunau, von Pelet, ogłosił, że odda w wieczy
 
 ## 1845–1871 · Tysiąc mórg na sto lat
 
-### Pięć linijek
+### Ogłoszenie w gazecie
 
 12 września 1845 roku von Gemmingen spróbował jeszcze raz. Dał ogłoszenie do gazet urzędowych. „Tysiąc mórg pastwiska”, około 255 hektarów, nadającego się pod pszenicę. Na sto lat. W małych kawałkach dowolnej wielkości. „Warunki można tu codziennie obejrzeć”. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644) To samo wydrukowano w Bydgoszczy i w Koszalinie. [9](https://www.digitale-sammlungen.de/de/view/bsb10001693?page=835) [10](https://www.digitale-sammlungen.de/de/view/bsb10795755?page=582)
 
 ![„Tausend Morgen Hütung”](assets/ogloszenie1845.webp)
 
 Ogłoszenie dziedzica von Gemmingena z 12 września. Od niego zaczyna się wieś. [8](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=644)
-
-Tym razem ludzie przyszli.
 
 ### Czterdzieści dwie parcele
 
@@ -74,7 +72,7 @@ W 1861 roku szukano do szkoły nauczyciela. W marcu następnego roku szukano 
 
 Urzędowy spis nauczycieli. W wierszu 34 Schmidt, Neu Grunau, na próbę. [19](https://www.digitale-sammlungen.de/de/view/bsb10014935?page=225)
 
-### Stolarz i szewc
+### Dwie żony idą do sądu
 
 Latem 1863 roku Rosa Ristau zażądała rozwodu z mistrzem stolarskim Carlem Friedrichem Ristauem. Napisała, że znęcał się nad nią tak, że mogła stracić życie, groził jej, nie dawał na utrzymanie i pił. Nikt nie wiedział, gdzie teraz jest. [36](https://archive.org/details/pbc.gda.pl.Nr_35_74923/page/n6/mode/1up)
 
@@ -98,7 +96,7 @@ W sprawie występował jej opiekun prawny, Jakob Kottke ze wsi. [78](https://ar
 
 ## 1871–1918 · Wieś młodych i nieobecnych
 
-### Dziewięćdziesiąt domów
+### Najwięcej ludzi w 1871 roku
 
 1 grudnia 1871 roku mieszkało tu 538 osób w dziewięćdziesięciu domach. W żadnym późniejszym spisie, który znamy, nie było ich tylu. Tylko 214 urodziło się na miejscu. Dzieci do dziesięciu lat było 197. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=506) Kto był tu dorosły, ten najpewniej skądś przyszedł. Wieś miała dopiero dwadzieścia pięć lat.
 
@@ -110,9 +108,7 @@ Spis ludności. W wierszu 26 Grunau (Neu): 90 domów i 538 osób. [24](https:
 
 W maju 1877 roku otwarto przystanek w [Bukowie](https://adamzorib.github.io/bukowo/), na północnym skraju tutejszych pól. [35](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) Linia przecięła wieś ukosem. Tor był starszy niż przystanek. Kolej ze Złotowa do Chojnic miała ruszyć 15 listopada 1871 roku. [103](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=720) W 1878 roku strażnice od 232 do 235 należały do tego samego okręgu pocztowego co Neu Grunau. [34](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=89) Linia istnieje do dziś. Przystanek nazywa się teraz Bukowo Człuchowskie. [50](https://commons.wikimedia.org/wiki/File:BukowoCz%C5%82uchowskieTrainStop.jpg)
 
-Jesienią 1878 roku na ospę chorowały owce karczmarza Kellera. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77366506) Wieś miała więc już gospodę.
-
-### Łóżko i wesele
+### Łóżko i wesele panny Rink
 
 W 1883 roku Paul Wegner chciał wykreślić stare długi z księgi, w której zapisywano, kto ma jakie prawa do ziemi. Jego gospodarstwo wciąż było coś winne pannie Rink. Miała dostać 51 talarów i 25 srebrnych groszy, łóżko za piętnaście talarów i wesele za pięć. Najpewniej tak zapisano jej udział w rodzinnym gospodarstwie. Panna Rink była jednak w Ameryce. Sąd wezwał ją przez gazetę na 12 lipca. Wezwał też parobka Friedricha Rinka, najpewniej jej krewnego. On też był w Ameryce i miał zapisaną taką samą sumę. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMU2HM4W4RN2NRCHAN4GNPX7XD2VYNKK?issuepage=10)
 
@@ -134,7 +130,7 @@ Pozew jego żony Mathilde nosi datę 28 maja, dziewięć dni później. Chciała
 
 W Ameryce był też Friedrich Stubbe. Został po nim dług u adwokatów: osiemnaście marek i osiemdziesiąt fenigów. Chcieli go wziąć z dwudziestu czterech marek, które Stubbe miał jeszcze w kasie rejencji. [40](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=77) Trzech innych mężczyzn sąd skazał w listopadzie 1872 roku, bo uchylili się od wojska. W lutym 1874 roku wciąż nie wiedział, gdzie są. [38](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=114) Kolonista Michael Gall miał odsiedzieć dziewięć miesięcy. W 1885 roku szukano go przez gazetę. [44](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1241) Za co był skazany, nie podano.
 
-### Stu czterdziestu dwóch na jednego
+### 142 uczniów i jeden nauczyciel
 
 W 1887 roku szkoła miała jedną klasę, jednego nauczyciela i 142 uczniów. Uczył ich Theodor Viereck, 37-latek po seminarium w Koszalinie. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) W 1890 roku gazeta w Elblągu wymieniła Neu-Grunau wśród wsi, w których przepełnione szkoły dostały drugą klasę. [22](https://archive.org/details/dlibra.bibliotekaelblaska.pl.160.8332483) Viereck był tu nauczycielem już w 1878 roku. [20](https://www.digitale-sammlungen.de/de/view/bsb11372415?page=408) Zastępował też urzędnika stanu cywilnego w Starym Gronowie. W listopadzie 1899 roku to zajęcie przejął nauczyciel stamtąd. [86](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=432)
 
@@ -174,7 +170,7 @@ We wsi był kiedyś mały punkt pocztowy. 23 stycznia 1900 roku go zlikwidowano
 
 W listopadzie 1902 roku ogłoszono upadłość Olgi Richter. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O2X3O7ONRP3O57L2SE5LC3LNSB6XRKV2?issuepage=25) Była wdową po Hermannie Richterze, właścicielu Wedelshofu. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12) 16 maja 1903 roku o wpół do jedenastej wierzyciele mieli zdecydować w sądzie w Złotowie, czy wolno sprzedać bez licytacji „kolonię Neu Grunau”. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38) Całej wsi nie dało się raczej sprzedać. Może chodziło o ziemię, którą mieszkańcy dzierżawili od dworu na sto lat. Ogłoszenie tego nie wyjaśnia. Kto kupił, też nie wiemy.
 
-### Nazwisko w księdze
+### Grunt sprzedany trzydzieści lat wcześniej
 
 W lutym 1873 roku Karl i Henriette Dupslaff sprzedali grunt w Nowym Gronowie. Kupił go Hermann Richter z Wedelshofu. Umowę spisał notariusz. Według pozwu Dupslaffowie zaraz potem wyjechali do Ameryki. Ziemi na kupca nie przepisali. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12)
 
@@ -188,15 +184,15 @@ Od sprzedaży minęło prawie trzydzieści jeden lat. Adresu Dupslaffów nikt ni
 
 ### Dzieci karczmarza
 
-August Keller był we wsi karczmarzem. W marcu 1904 roku już nie żył. Handlarz bydła Karl Timm z Linde, najpewniej dzisiejszej Lipki, chciał od jego rodziny 2088 marek. Chodziło o jakieś wspólne interesy. Odsetki liczył od lipca 1893 roku. Pozwał wdowę Karoline i ośmioro dzieci. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74RU7AC5GDCUMQ5NFOU6NYZWJPQNJQL?issuepage=14)
+August Keller był we wsi karczmarzem. O karczmarzu Kellerze, najpewniej o nim, gazeta pisała już jesienią 1878 roku, bo jego owce chorowały na ospę. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77366506) W marcu 1904 roku August już nie żył. Handlarz bydła Karl Timm z Linde, najpewniej dzisiejszej Lipki, chciał od jego rodziny 2088 marek. Chodziło o jakieś wspólne interesy. Odsetki liczył od lipca 1893 roku. Pozwał wdowę Karoline i ośmioro dzieci. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74RU7AC5GDCUMQ5NFOU6NYZWJPQNJQL?issuepage=14)
 
 Z pozwu widać, gdzie wtedy mieszkały. Julius pracował w Berlinie przy tramwajach elektrycznych. Albert był tam pomocnikiem w handlu. Auguste mieszkała w Köpenick, dziś to część Berlina. Hulda wyszła za nauczyciela i mieszkała w Charlottenburgu. August był rzeźnikiem w Linde. W Nowym Gronowie zostali Hermann i niepełnoletnia Bertha. Wilhelm był w Ameryce, ale nikt nie wiedział gdzie. To jego sąd w Chojnicach wzywał przez gazetę, na 10 czerwca. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74RU7AC5GDCUMQ5NFOU6NYZWJPQNJQL?issuepage=14)
 
 W pozwie Hulda nosi nazwisko Herfarth. Jej mąż to najpewniej nauczyciel Gustav Herfort. Kiedyś mieszkał w Nowym Gronowie, potem w Charlottenburgu. W 1891 roku ubezpieczył się na życie. W 1914 roku towarzystwo ogłosiło, że jego polisa zaginęła. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z7L7TFDOCNBLKJ46FSEU22GZMR6HDVJM?issuepage=9) Alfred Herfort, ranny pod Verdun, mógł być ich synem. Dowodu nie mamy.
 
-### Poseł w rozrzuconej wsi
+### Poseł antysemitów
 
-W niedzielę 19 sierpnia 1906 roku po południu do wsi przyjechał poseł Böckler. Należał do partii antysemitów, czyli ludzi, którzy z wrogości do Żydów zrobili program polityczny. Zebranie prowadził nauczyciel Gehrke. Tym razem poseł mówił o podatkach. Wieczorem to samo powtórzył w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2)
+W niedzielę 19 sierpnia 1906 roku po południu do wsi przyjechał poseł Böckler. Należał do partii antysemitów, czyli ludzi, którzy z wrogości do Żydów zrobili program polityczny. Zebranie prowadził nauczyciel Gehrke. Poseł mówił o podatkach. Wieczorem to samo powtórzył w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2)
 
 Znamy to tylko z gazety, która go popierała. Dlatego jej słowom o tłumie i oklaskach lepiej nie ufać. Zostawiła jednak dobry opis miejsca: „wieś kolonistów, rozrzucona daleko po okolicy”. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2) Trzy lata wcześniej sąd ukarał Böcklera [grzywną za zniesławienie](https://adamzorib.github.io/czluchow/#syn1900).
 
@@ -210,7 +206,7 @@ Na ziemi Karla Schulza w Nowym Gronowie był zapisany dług: 90 marek dla praw
 
 W maju 1913 roku pozwali więc jednego ze spadkobierców, Hermanna Alberta Brachvogla. Mieszkał kiedyś w Albuquerque. Miasto o tej nazwie leży w Stanach Zjednoczonych. Gdzie był teraz, nikt nie wiedział. Sąd w Złotowie wzywał go w sprawie Schulza na 30 lipca, na dziesiątą rano. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XRAJ6LTD22VHP4HJU27ELOHYBNA3Y2?issuepage=11) Jak to się skończyło, nie wiemy.
 
-### Trzy terminy w sądzie
+### Trzy licytacje ziemi
 
 Gazeta z Torunia drukowała kalendarz przymusowych licytacji. W 1914 roku był w nim J. Rubarth z Neu-Grunau i jego trzynaście hektarów. Termin wyznaczono na 3 marca. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_049_168601/page/n7) Rok później trwała już wojna. Na wtorek 23 marca 1915 roku, na wpół do jedenastej, sąd w Złotowie wyznaczył licytację ziemi M. Josepha ze wsi. Było to trochę ponad pięć hektarów. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_062_168939/page/n15) Na 10 lipca 1917 roku, na tę samą godzinę, wyznaczono licytację kilku nieruchomości wdowy W. Manthey. Ich obszaru nie podano. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_149_170136/page/n3)
 
@@ -250,9 +246,9 @@ Spis szkół z 1 maja. Nagłówek i wiersze, wśród nich 274, Neu-Grunau. [23
 
 28 marca 1930 roku w gazecie „Ostland” ukazało się małe ogłoszenie. Franz Fritz z Neu-Grunau pytał, kto zna adres Hermanna Wintera „albo jego żony”. Winter był wcześniej osadnikiem w Małej Cerkwicy. Obok niemieckich nazw wsi i powiatu Fritz podał w nawiasach polskie, pewnie dlatego, że wieś od dziesięciu lat leżała już w Polsce. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.13.15737288/page/n13) Po co szukał Winterów, nie napisał. Czy ich znalazł, nie wiemy.
 
-### Sobota przed Zielonymi Świątkami
+### Pożar u Merdela
 
-7 czerwca 1930 roku zapaliło się u gospodarza Merdela. Wiał wiatr. Ogień przeskoczył z domu na stodołę, oborę i szopy. Dachy były ze słomy i papy. Budynki spłonęły do fundamentów. Uratowano sprzęty domowe i zwierzęta. Sprzęt rolniczy przepadł cały. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
+W sobotę 7 czerwca 1930 roku, przed Zielonymi Świątkami, zapaliło się u gospodarza Merdela. Wiał wiatr. Ogień przeskoczył z domu na stodołę, oborę i szopy. Dachy były ze słomy i papy. Budynki spłonęły do fundamentów. Uratowano sprzęty domowe i zwierzęta. Sprzęt rolniczy przepadł cały. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
 
 ![Ogień u Merdela](assets/pozar1930.webp)
 
@@ -262,7 +258,7 @@ Gazeta „Deutsche Rundschau” z 15 czerwca. [48](https://archive.org/details/
 
 3 marca 1931 roku rolnicy założyli w [Mosinach](https://adamzorib.github.io/mosiny/#mleko1931) spółdzielnię, która miała wspólnie sprzedawać mleko. W trzyosobowym zarządzie był gospodarz Karl Powelski z Nowego Gronowa. Drugi członek mieszkał w Myśligoszczy, trzeci w Mosinach. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
 
-### Sto sześćdziesiąt cztery punkty
+### Strzelec Zins
 
 W grudniu 1935 roku gazety podały wyniki mistrzostw Niemiec w strzelaniu z broni małokalibrowej. Porównano w nich wyniki nadesłane z okręgów. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNOPJLZFQW64DIIUQKZZPLVMDQ5KHM3Z?issuepage=10) Wśród młodych strzelców wygrał E. Zins. Miał 164 punkty, o piętnaście więcej niż mistrz Wirtembergii. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3EPZNG7XOOIG3YBI7PPZLLND4NPFMRQ7?issuepage=6) Należał do oddziału strzeleckiego „Neu-Grunau (Pommern)”. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNOPJLZFQW64DIIUQKZZPLVMDQ5KHM3Z?issuepage=10) To najpewniej Nowe Gronowo. Powiat złotowski nie należał jeszcze wtedy do prowincji Pomorze. Sportowcy mieli jednak własne okręgi. W okręgu Pomorze grała na przykład drużyna piłkarska z Piły, stolicy tutejszej prowincji. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EXNSDV6RPSIFBS732GT2DA6LIPVUTKFS?issuepage=4) Innej wsi Neu Grunau w tych stronach nie znaleźliśmy. Imienia gazety nie podały. Prasa była wtedy pod kontrolą władzy.
 
@@ -276,17 +272,19 @@ Równoległe drogi, przy nich zagrody. Tory przecinają wieś ukosem. [49](http:
 
 Mieszkańców ubywało. W 1925 roku było ich 430, w 1939 już tylko 335. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/flatow.html)
 
-### Ernst Birkholz
+### Cmentarz
 
 Cmentarz leży przy szosie ze Starego Gronowa, koło skrzyżowania i dawnej szkoły. W 1992 roku naliczono na nim 106 mogił, trzydzieści lip i trzynaście dębów. Zachowała się tablica dziecka. Ernst Birkholz żył osiem miesięcy, od czerwca 1896 do lutego 1897 roku. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/nowe-gronowo-cmentarz.html) Christian Birckholz był jednym z trzech gospodarzy z 1859 roku. [14](https://www.digitale-sammlungen.de/de/view/bsb10014931?page=230) Czy to ta sama rodzina, nie wiemy.
 
 ### Fryderyka Kalla
 
-„Ten teren zawsze był polsko-niemiecki, wielu ludzi znało oba języki”, mówiła w 2001 roku Fryderyka Kalla z Nowego Gronowa. Urodziła się w tej okolicy. Jako czternastolatka pracowała w Berlinie, w sklepie kuzynki. Trafiła tam na olimpiadę w 1936 roku, ale były takie tłumy, że „niewiele udało mi się zobaczyć”. Od 1940 roku była kucharką u barona Wilhelma Knigge w pałacu w Grunau. Opiekowała się też jego dziećmi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+„Ten teren zawsze był polsko-niemiecki, wielu ludzi znało oba języki”, mówiła w 2001 roku Fryderyka Kalla z Nowego Gronowa. Urodziła się w tej okolicy. Jako czternastolatka pracowała w Berlinie, w sklepie kuzynki. Trafiła tam na olimpiadę w 1936 roku, ale były takie tłumy, że „niewiele udało mi się zobaczyć”. Od 1940 roku była kucharką u barona Wilhelma Knigge w [pałacu w Grunau](https://adamzorib.github.io/stare-gronowo/#ucieczka1945). Opiekowała się też jego dziećmi. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
 25 stycznia 1945 roku uciekła z rodziną barona na zachód. Jechali osiem tygodni konnym wozem obitym dywanami. W jednym wozie były dwadzieścia dwie osoby. Najmłodsza córka Kniggów miała osiem miesięcy. Baron miał plan gotowy wcześniej. Nocowali w majątkach, nigdy na wozach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
-Co działo się wtedy w samej wsi, nie wiemy. Nie znaleźliśmy żadnej relacji. Jest tylko jeden ślad. Rolnik Robert Giessl z Neu-Grunau miał 58 lat i służył w Volkssturmie. Tak nazywały się oddziały, do których pod koniec wojny wcielano cywilów. Po wojnie szukał go niemiecki Czerwony Krzyż. Ostatni raz wiedziano o nim w styczniu 1945 roku w Poznaniu. [83](https://archive.org/details/vs-pom_20260905) Sąsiednią [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) zajęła 24 lutego 1945 roku radziecka 19. Armia. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+### Koniec wojny we wsi
+
+Co działo się zimą 1945 roku w samej wsi, nie wiemy. Nie znaleźliśmy żadnej relacji. Jest tylko jeden ślad. Rolnik Robert Giessl z Neu-Grunau miał 58 lat i służył w Volkssturmie. Tak nazywały się oddziały, do których pod koniec wojny wcielano cywilów. Po wojnie szukał go niemiecki Czerwony Krzyż. Ostatni raz wiedziano o nim w styczniu 1945 roku w Poznaniu. [83](https://archive.org/details/vs-pom_20260905) Sąsiednią [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) zajęła 24 lutego 1945 roku radziecka 19. Armia. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## 1945–1989 · Nowe Gronowo
 
@@ -310,15 +308,19 @@ Rolnik pojechał do urzędu w Starym Gronowie. Za drugim razem przywiózł dowo
 
 Do powiatu, do Złotowa, dwa razy pojechała żona rolnika. Okazało się, że urzędnicy pomylili się w 1961 roku. Za oddanie radia chcieli jednak 200 złotych kosztów. Po skardze w komitecie partii obiecali odesłać je 17 października, ale nie odesłali. Pod koniec miesiąca gazeta zapytała urząd, jak wynagrodzi rolnikowi straty. Do połowy grudnia nie dostała odpowiedzi. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66389) Jak sprawa się skończyła, nie wiemy.
 
-### Olimpiada i głosowanie przed dziesiątą
+### Olimpiada Wiedzy Rolniczej
 
 W styczniu 1970 roku gazeta wymieniła troje zwycięzców wojewódzkich eliminacji Olimpiady Wiedzy Rolniczej. Jednym z nich był Zenon Rumiński z Nowego Gronowa. Mieli szansę wystąpić w finale w telewizji. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188)
 
-19 marca 1972 roku były wybory do Sejmu. Partyjna gazeta pochwaliła Nowe Gronowo: do dziesiątej rano głosowali wszyscy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71541) Lista kandydatów była w takich wyborach tylko jedna.
-
-### Dziewięć sekcji straży
+### Pożar stodoły w 1971 roku
 
 W lutym 1971 roku, w piątek wieczorem, zapaliła się we wsi drewniana stodoła kryta papą. Przyczyną było zaprószenie ognia. Gasiło go aż dziewięć sekcji straży, ale stodoła spłonęła razem z maszynami rolniczymi. Straty oceniono na około osiemdziesiąt tysięcy złotych. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70773)
+
+### Głosowanie przed dziesiątą
+
+19 marca 1972 roku były wybory do Sejmu. Partyjna gazeta pochwaliła Nowe Gronowo: do dziesiątej rano głosowali wszyscy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71541) Lista kandydatów była w takich wyborach tylko jedna.
+
+### Młodzież remontuje świetlicę
 
 W kwietniu 1973 roku gazeta napisała, że młodzież ze Związku Socjalistycznej Młodzieży Wiejskiej kończy remont świetlicy. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) W lipcu dodała, że naprawiono też ogrodzenie wokół szkoły. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72916)
 
@@ -328,7 +330,7 @@ Latem 1985 roku Nowe Gronowo pojechało na turniej do Starego. „Na czele koro
 
 Potem do gazety przyszedł list. Nauczycielka spoza województwa napisała, że Nowe Gronowo wygrało „i słusznie”, ale „od początku było niesprawiedliwie”, a Stare skrzywdzono. Między drużynami rosła wrogość. Redakcja dała listowi tytuł „Zabawa zostawiła osad”. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3444)
 
-### Ziemi nie można oszukać
+### Sołtys Madej kandyduje do Sejmu
 
 Antoni Madej przyszedł tu w 1972 roku. Kupił gospodarstwo, które jego ojciec oddał wcześniej państwu. „Było tego niecałe czternaście hektarów”. Zaczął od kur niosek. W 1989 roku miał 33 hektary, był sołtysem i kandydował do Sejmu z listy partii. „Jeść trzeba trzy razy dziennie i nie można tego zmienić”, tłumaczył. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4003) [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
 
@@ -344,11 +346,13 @@ Uszkodziła dach domu i zrobiła dużą dziurę w dachu sklepu. Sklep był aku
 
 Stanisław Kosiarkiewicz był do 1978 roku tokarzem w Debrznie. Potem kupił na kredyt niecałe dziesięć hektarów. Pierwszy ciągnik był cztery lata starszy od niego. Maszyny kupował ze złomu. W 2000 roku gospodarował z rodziną na ponad stu pięćdziesięciu hektarach. „Więcej napracowałem się kiedyś na dziewięciu hektarach” niż teraz, mówił. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59942)
 
+### Dożynki gminy
+
 Jesienią 2001 roku Nowe Gronowo urządziło dożynki całej gminy. W loterii wygrywał każdy los. Bawiono się w budynku szkoły. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611)
 
-### Osiem punktów karnych
+### Mistrz Polski w orce
 
-Syn Stanisława Kosiarkiewicza, Krzysztof, trenował orkę od dwunastego roku życia. W 2002 roku został mistrzem Polski. Rok później pojechał na europejskie zawody do Turyngii, z seryjnym pługiem. Zajął dwudzieste miejsce na dwudziestu ośmiu. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
+Krzysztof, syn Stanisława Kosiarkiewicza, trenował orkę od dwunastego roku życia. W 2002 roku został mistrzem Polski. Rok później pojechał na europejskie zawody do Turyngii, z seryjnym pługiem. Zajął dwudzieste miejsce na dwudziestu ośmiu. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
 Zaraz potem bronił tytułu w kraju. Znajomy chciał z nim porozmawiać i wsiadł do ciągnika. Tego nie było wolno. Osiem punktów karnych i trzecie miejsce. Do pierwszego zabrakło trzech punktów. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
@@ -356,7 +360,7 @@ W lipcu 2004 roku gazeta napisała, że Kosiarkiewiczowie dostali unijne pieni
 
 ### Śmieci nie będzie
 
-Na początku 2002 roku firma chciała otworzyć pakowalnię śmieci w dawnej jednostce wojskowej w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Mieszkańcy obu wsi się sprzeciwili. Do rady gminy trafił protest na piśmie. W lutym firma się wycofała. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+Na początku 2002 roku firma chciała otworzyć pakowalnię śmieci w dawnej jednostce wojskowej w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Mieszkańcy Nowego Gronowa i Myśligoszczy się sprzeciwili. Do rady gminy trafił protest na piśmie. W lutym firma się wycofała. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
 
 ### Na wspólną wieżę
 
@@ -370,17 +374,17 @@ W czerwcu 2006 roku gazeta pokazała zdjęcie rzepaku z pola w Nowym Gronowi
 
 W czerwcu 2007 roku rada sołecka urządziła pierwszy festyn. Motolotnia zrzuciła dzieciom cukierki. Przygotowano ławki dla 130 osób i trzeba było dostawiać. „Nic się do tej pory nie działo. Chcielibyśmy, żeby Nowe Gronowo wreszcie zaistniało”, mówił sołtys Zdzisław Teter. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
 
-Zaistniało. Rok później wieś wygrała turniej siatkówki pięciu sołectw, a jesienią 2009 roku prowadziła w turniejach sołectw gminy Debrzno. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
+Rok później wieś wygrała turniej siatkówki pięciu sołectw, a jesienią 2009 roku prowadziła w turniejach sołectw gminy Debrzno. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82460)
 
 Latem 2010 roku turniej siatkówki sołectw odbył się w Nowym Gronowie. Zagrało siedem drużyn, a gospodarze byli trzeci. Rada sołecka i mieszkańcy poczęstowali wszystkich kiełbaskami i słodyczami. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82634)
 
-### Czerwona farba
+### Kurs pierwszej pomocy
 
 Jesienią 2007 roku kilkanaście kobiet z gminy Debrzno uczyło się pierwszej pomocy. W pierwszej grupie były osoby z Nowego Gronowa. „Ranna” kobieta miała na ręce czerwoną farbę zamiast krwi. Do sąsiedniego Starego Gronowa karetka jechała czasem dwadzieścia albo trzydzieści minut. Dlatego w każdym sołectwie miały być przynajmniej dwie osoby, które umieją pomóc, zanim przyjedzie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82268)
 
-### Świetlica pod numerem 27
+### Świetlica
 
-Na początku 1986 roku gazeta wymieniła Nowe Gronowo wśród wsi, w których działa klub albo świetlica. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3521) W sierpniu 2009 roku napisała, że gmina dostanie unijne pieniądze na rozbudowę i remont dwóch świetlic: tutaj i w [Uniechowie](https://adamzorib.github.io/uniechow/). [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451) Kiedy skończono remont, nie wiemy. W 2023 roku wyznaczono świetlicę na lokal wyborczy, także dla Boboszewa, Buki i Drozdowa. [91](https://slupsk.kbw.gov.pl/uploaded_files/1682585390_postanowienie1012023-debrznoobwody.pdf)
+Na początku 1986 roku gazeta wymieniła Nowe Gronowo wśród wsi, w których działa klub albo świetlica. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3521) W sierpniu 2009 roku napisała, że gmina dostanie unijne pieniądze na rozbudowę i remont dwóch świetlic: tutaj i w [Uniechowie](https://adamzorib.github.io/uniechow/). [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451) Kiedy skończono remont, nie wiemy. W 2023 roku wyznaczono świetlicę, pod numerem 27, na lokal wyborczy, także dla Boboszewa, Buki i Drozdowa. [91](https://slupsk.kbw.gov.pl/uploaded_files/1682585390_postanowienie1012023-debrznoobwody.pdf)
 
 ### Dziś
 
@@ -422,13 +426,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 V 1877** — Otwarto przystanek w Bukowie. [35](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
 
-**12 VII 1883** — Termin w sądzie w sprawie łóżka i wesela panny Rink. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HMU2HM4W4RN2NRCHAN4GNPX7XD2VYNKK?issuepage=10)
-
 **19 V 1885** — Wdowa Lettau pozywa dłużnika w Ameryce. [41](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=728)
 
 **1887** — 142 uczniów w jednej klasie. [21](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up)
-
-**17 V 1894** — Zapowiedź licytacji: maciora, bryczka i maszyna do szycia. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
 
 **VIII 1896** — 25 marek na dzwony, choć kościoła we wsi nie ma. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_201_257764/page/n1)
 
@@ -438,13 +438,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 V 1903** — Termin zebrania wierzycieli Olgi Richter w sprawie sprzedaży kolonii. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3WVQ3JODA4TL3QWZCNZ7LY6ZR7YMJDQ4?issuepage=38)
 
-**18 I 1904** — Pozew w sprawie gruntu sprzedanego w 1873 roku. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/242J6X4O2QIEH426U6FB5ZY7572FOLS7?issuepage=12)
-
-**III 1904** — Pozew przeciw rodzinie karczmarza Kellera. Jeden syn jest gdzieś w Ameryce. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/W74RU7AC5GDCUMQ5NFOU6NYZWJPQNJQL?issuepage=14)
-
 **19 VIII 1906** — We wsi przemawia poseł Böckler. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P4DJBG2ZJY5W27CDEKBLLQJRY43VLPSL?issuepage=2)
-
-**V 1913** — Dwaj gospodarze pozywają spadkobiercę, który mieszkał w Albuquerque. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y3XRAJ6LTD22VHP4HJU27ELOHYBNA3Y2?issuepage=11) [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FPYA3BQD7BBONX2R5VBSVBFAALICP6BP?issuepage=14)
 
 **23 III 1915** — Termin przymusowej licytacji ziemi M. Josepha. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_062_168939/page/n15)
 
@@ -456,17 +450,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 V 1927** — Trzy klasy, 86 dzieci. [23](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
-**28 III 1930** — Franz Fritz szuka przez gazetę adresu Winterów. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.13.15737288/page/n13)
-
 **7 VI 1930** — Pożar u Merdela. [48](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74343455/page/n8/mode/1up)
-
-**3 III 1931** — Karl Powelski w zarządzie mleczarni w Mosinach. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
 
 **XII 1935** — E. Zins, najpewniej stąd, wygrywa zawody młodych strzelców. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3EPZNG7XOOIG3YBI7PPZLLND4NPFMRQ7?issuepage=6)
 
 **I 1945** — Ostatni ślad rolnika Roberta Giessla, w Poznaniu. [83](https://archive.org/details/vs-pom_20260905)
 
 **25 I 1945** — Fryderyka Kalla wyjeżdża z rodziną barona. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
+
+**24 II 1945** — Wojska radzieckie zajmują sąsiednią Myśligoszcz. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **XI 1946** — Fryderyka Kalla wraca. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67621)
 
@@ -475,8 +467,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1954** — Wspólna gromada ze Starym Gronowem. [53](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **10 X 1966** — Poborca zabiera rolnikowi radio. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66389)
-
-**I 1970** — Zenon Rumiński wśród zwycięzców wojewódzkiej Olimpiady Wiedzy Rolniczej. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188)
 
 **II 1971** — Dziewięć sekcji straży gasi stodołę. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70773)
 
@@ -490,25 +480,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **31 I 2000** — Wiatr przenosi stodołę. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59841)
 
+**jesień 2001** — Dożynki całej gminy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611)
+
 **2002** — Krzysztof Kosiarkiewicz mistrzem Polski w orce. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
 **II 2002** — Firma rezygnuje z pakowalni śmieci. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
 
-**VII 2004** — Gazeta pisze o ciągniku kupionym z pomocą Unii. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
-
 **IX 2005** — Rodziny z obu Gronowów zbierają na remont kościoła. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586)
 
-**VI 2006** — Gazeta pokazuje bardzo wysoki rzepak. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81588)
-
 **VI 2007** — Cukierki z motolotni. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82060)
-
-**XI 2007** — Gazeta opisuje kurs pierwszej pomocy. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82268)
 
 **2008** — Wygrany turniej siatkówki. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583)
 
 **VIII 2009** — Zapowiedź remontu świetlicy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
-
-**lato 2010** — Turniej siatkówki siedmiu drużyn. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82634)
 
 ## Liczby, nazwy, osoby
 

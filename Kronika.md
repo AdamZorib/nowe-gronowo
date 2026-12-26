@@ -134,7 +134,7 @@ Spis szkół. W wierszu 15 Neu-Grunau i nauczyciel Theodor Viereck. [20](https
 
 ### Maciora, bryczka i maszyna do szycia
 
-W czwartek 17 maja 1894 roku o dziesiątej rano komornik z Debrzna miał sprzedawać we wsi cudze rzeczy. Były wśród nich maciora z sześcioma prosiętami, bryczka, maszyna do szycia, sieczkarnia, duży stół, szafa na ubrania, szafa na bieliznę i komoda. Na liście była nawet pościel: pierzynę, dwa spodnie pierzaty i trzy poduszki. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
+W czwartek 17 maja 1894 roku o dziesiątej rano komornik z Debrzna miał sprzedawać we wsi cudze rzeczy. Były wśród nich maciora z sześcioma prosiętami, bryczka, maszyna do szycia, sieczkarnia, duży stół, szafa na ubrania, szafa na bieliznę i komoda. Na liście była nawet pościel: pierzyna, dwa spodnie pierzaty i trzy poduszki. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_109_246881/page/n5)
 
 ![Licytacja we wsi](assets/licytacja1894.webp)
 

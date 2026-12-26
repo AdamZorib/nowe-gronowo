@@ -352,6 +352,8 @@ Syn Stanisława Kosiarkiewicza, Krzysztof, trenował orkę od dwunastego roku ż
 
 Zaraz potem bronił tytułu w kraju. Znajomy chciał z nim porozmawiać i wsiadł do ciągnika. Tego nie było wolno. Osiem punktów karnych i trzecie miejsce. Do pierwszego zabrakło trzech punktów. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
+W lipcu 2004 roku gazeta napisała, że Kosiarkiewiczowie dostali unijne pieniądze jeszcze przed wejściem Polski do Unii. Było to 112 tysięcy złotych na nowoczesny ciągnik, połowa jego ceny. Za drugą połowę, mówił Krzysztof, „nie kupilibyśmy pewnie nowego sprzętu polskiej produkcji”. Na swoich trzydziestu hektarach pracował „po godzinach”. Na co dzień był doradcą w angielskiej firmie rolniczej. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
+
 ### Śmieci nie będzie
 
 Na początku 2002 roku firma chciała otworzyć pakowalnię śmieci w dawnej jednostce wojskowej w [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). Mieszkańcy obu wsi się sprzeciwili. Do rady gminy trafił protest na piśmie. W lutym firma się wycofała. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
@@ -491,6 +493,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2002** — Krzysztof Kosiarkiewicz mistrzem Polski w orce. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74583)
 
 **II 2002** — Firma rezygnuje z pakowalni śmieci. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390)
+
+**VII 2004** — Gazeta pisze o ciągniku kupionym z pomocą Unii. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
 
 **IX 2005** — Rodziny z obu Gronowów zbierają na remont kościoła. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81586)
 
@@ -1019,6 +1023,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 113. [Nationale Rundschau, Laupheimer Kurier, 3 XII 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EXNSDV6RPSIFBS732GT2DA6LIPVUTKFS?issuepage=4) · DE  
    S. 4, wyniki piłkarskie według okręgów. W okręgu Pomorze („Gau Pommern”) gra Hertha Schneidemühl, czyli klub z Piły. — Odczyt ze skanu · XII 2026
+
+114. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 VII 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239) · PL  
+   S. 5: rolnicy z gminy Debrzno po wejściu do Unii Europejskiej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 

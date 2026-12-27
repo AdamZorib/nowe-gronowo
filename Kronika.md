@@ -390,6 +390,8 @@ Na początku 1986 roku gazeta wymieniła Nowe Gronowo wśród wsi, w których 
 
 Szkoły już nie ma. W 2003 roku dzieci dojeżdżały do Starego Gronowa. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74540) W 2021 roku mieszkało tu 170 osób. [1](https://pl.wikipedia.org/wiki/Nowe_Gronowo)
 
+Strona gminy wymienia dwie cenne zagrody z lat dwudziestych XX wieku, pod numerami 1 i 27. [115](https://debrzno.pl/miasto/miasto-i-gmina/solectwa/nowe-gronowo/) Pod numerem 27 jest dziś świetlica. [91](https://slupsk.kbw.gov.pl/uploaded_files/1682585390_postanowienie1012023-debrznoobwody.pdf) Na dożynkach gminy wieniec z Nowego Gronowa był drugi w 2023 i w 2026 roku. [116](https://debrzno.pl/dozynki-gminne-w-glownej/) [118](https://debrzno.pl/dozynki-gminne-w-drozdowie-2026/) W 2025 roku pierwsze miejsce zajęła tutejsza drożdżówka. [117](https://debrzno.pl/dozynki-gminne-w-starym-gronowie/) Rok później wieś stała pierwsza na liście wyników turnieju wsi, więc najpewniej go wygrała. [118](https://debrzno.pl/dozynki-gminne-w-drozdowie-2026/)
+
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -493,6 +495,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2008** — Wygrany turniej siatkówki. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82583)
 
 **VIII 2009** — Zapowiedź remontu świetlicy. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82451)
+
+**30 VIII 2025** — Najlepsza drożdżówka na dożynkach gminy. [117](https://debrzno.pl/dozynki-gminne-w-starym-gronowie/)
 
 ## Liczby, nazwy, osoby
 
@@ -1011,6 +1015,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 114. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 VII 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239) · PL  
    S. 5: rolnicy z gminy Debrzno po wejściu do Unii Europejskiej. — Tekst rozpoznany maszynowo · XII 2026
 
+115. [Gmina Debrzno, strona sołectwa Nowe Gronowo](https://debrzno.pl/miasto/miasto-i-gmina/solectwa/nowe-gronowo/) · PL  
+   Zagrody z lat dwudziestych pod numerami 1 i 27. — Strona internetowa · XII 2026
+
+116. [Gmina Debrzno, 4 IX 2023](https://debrzno.pl/dozynki-gminne-w-glownej/) · PL  
+   Dożynki w Głównej: drugie miejsce za wieniec. — Strona internetowa · XII 2026
+
+117. [Gmina Debrzno, 4 IX 2025](https://debrzno.pl/dozynki-gminne-w-starym-gronowie/) · PL  
+   Dożynki w Starym Gronowie: pierwsze miejsce za drożdżówkę. — Strona internetowa · XII 2026
+
+118. [Gmina Debrzno, 31 VIII 2026](https://debrzno.pl/dozynki-gminne-w-drozdowie-2026/) · PL  
+   Dożynki w Drozdowie: drugie miejsce za wieniec. — Strona internetowa · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Słownik geograficzny z 1881 roku podaje, że wieś powstała „po r. 1766”. To pomyłka, bo ogłoszenie, gazety i mapy wskazują rok 1846. List strat z I wojny nie oglądaliśmy w druku, znamy je z indeksu. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie omówiono po polsku. Słownik geograficzny z 1881 roku podaje, że wieś powstała „po r. 1766”. To pomyłka, bo ogłoszenie, gazety i mapy wskazują rok 1846. List strat z I wojny nie oglądaliśmy w druku, znamy je z indeksu. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Nowego Gronowa, w: Ziemia Czarne, https://adamzorib.github.io/nowe-gronowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
